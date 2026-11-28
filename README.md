@@ -32,8 +32,8 @@ Actions → "🤖 Trading Bot" → "Run workflow" → action: `scan`
 
 ## Что уже настроено (не нужно менять)
 
-- **Telegram Token:** `8656633074:AAF_wY9b4iENW6HJ0HvZE2Ir-YHmmdCl16Y`
-- **Telegram Chat ID:** `73400175`
+- **Telegram Token:** хранится в секрете `TG_TOKEN` (Settings → Secrets → Actions), в коде не указывается
+- **Telegram Chat ID:** хранится в секрете `TG_CHAT_ID`
 - **Email:** `m5827777@gmail.com`
 - **Размер позиции:** $100/сделка (paper trading)
 - **Мин. удержание:** 0 (торгует мгновенно)
