@@ -16,7 +16,9 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
-    },
+    }
+  ],
+  "closedTrades": [
     {
       "id": "BTW_sE_1795862345689",
       "symbol": "BTW",
@@ -29,13 +31,17 @@
       "entryDate": "2026-11-28T10:39:05.689Z",
       "entrySignal": "Golden Cross сегодня · EMA9=0.9889 > EMA21=0.9419 · RSI=64 · Vol x2.8",
       "strength": 92,
-      "regime": "BULL_TREND",
+      "regime": "BEAR",
       "size": 100,
       "src": "CoinGecko",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 1.2206175299791815,
+      "exitTime": 1795890471543,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -16.075970852852585,
+      "pnlUsd": -16.075970852852585,
+      "total": 83.92402914714742
+    },
     {
       "id": "FIGR_HELOC_sE_1795567460838",
       "symbol": "FIGR_HELOC",
@@ -11372,20 +11378,20 @@
     "TRX_sM": 1793418843948,
     "U_sE": 1794462955291,
     "VVV_sM": 1795690319475,
-    "BTW_sE": 1795862345690
+    "BTW_sE": 1795969671543
   },
-  "scanCount": 3045,
+  "scanCount": 3046,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-11-28T14:56:11.447Z",
+  "lastScan": "2026-11-28T18:28:28.353Z",
   "lastReport": "2026-11-28T14:56:11.447Z",
   "marketRegime": "BEAR",
   "fearGreed": 10,
   "totalStats": {
-    "trades": 486,
+    "trades": 487,
     "wins": 159,
-    "losses": 327,
-    "totalPnl": 81.42835047166506,
-    "invested": 48600
+    "losses": 328,
+    "totalPnl": 65.35237961881248,
+    "invested": 48700
   },
   "byStrategy": {
     "sR": {
@@ -11394,9 +11400,9 @@
       "pnl": -71.410884298642
     },
     "sE": {
-      "trades": 272,
+      "trades": 273,
       "wins": 84,
-      "pnl": 145.26047510767117
+      "pnl": 129.1845042548186
     },
     "sM": {
       "trades": 84,
@@ -11451,9 +11457,9 @@
         "pnl": -54.4342463436583
       },
       "sE": {
-        "trades": 66,
+        "trades": 67,
         "wins": 13,
-        "pnl": -152.25479059784286
+        "pnl": -168.33076145069543
       }
     },
     "BEAR_TREND": {
@@ -11491,5 +11497,5 @@
       }
     }
   },
-  "btcDominance": 57.7
+  "btcDominance": 57.8
 }
