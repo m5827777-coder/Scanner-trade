@@ -1,5 +1,6 @@
 {
-  "openPositions": [
+  "openPositions": [],
+  "closedTrades": [
     {
       "id": "VVV_sM_1795690319475",
       "symbol": "VVV",
@@ -12,13 +13,17 @@
       "entryDate": "2026-11-26T10:51:59.475Z",
       "entrySignal": "Пробой 20d max $27.0600 на +1.3% · Объём x3.3 · RSI=64",
       "strength": 87,
-      "regime": "BULL_TREND",
+      "regime": "BEAR",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 24.97,
+      "exitTime": 1795957285949,
+      "exitReason": "🛑 SL -7%",
+      "pnl": -8.935083880379295,
+      "pnlUsd": -8.935083880379295,
+      "total": 91.0649161196207
+    },
     {
       "id": "BTW_sE_1795862345689",
       "symbol": "BTW",
@@ -11377,21 +11382,21 @@
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
     "U_sE": 1794462955291,
-    "VVV_sM": 1795690319475,
+    "VVV_sM": 1796036485949,
     "BTW_sE": 1795969671543
   },
-  "scanCount": 3050,
+  "scanCount": 3051,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-11-29T05:08:56.413Z",
-  "lastReport": "2026-11-29T05:08:56.413Z",
+  "lastScan": "2026-11-29T13:02:03.976Z",
+  "lastReport": "2026-11-29T13:02:03.976Z",
   "marketRegime": "BEAR",
   "fearGreed": 11,
   "totalStats": {
-    "trades": 487,
+    "trades": 488,
     "wins": 159,
-    "losses": 328,
-    "totalPnl": 65.35237961881248,
-    "invested": 48700
+    "losses": 329,
+    "totalPnl": 56.41729573843318,
+    "invested": 48800
   },
   "byStrategy": {
     "sR": {
@@ -11405,9 +11410,9 @@
       "pnl": 129.1845042548186
     },
     "sM": {
-      "trades": 84,
+      "trades": 85,
       "wins": 25,
-      "pnl": 7.578759662636003
+      "pnl": -1.3563242177432926
     }
   },
   "byRegime": {
@@ -11452,9 +11457,9 @@
         "pnl": -114.82673964839331
       },
       "sM": {
-        "trades": 11,
+        "trades": 12,
         "wins": 3,
-        "pnl": -54.4342463436583
+        "pnl": -63.3693302240376
       },
       "sE": {
         "trades": 67,
@@ -11497,5 +11502,5 @@
       }
     }
   },
-  "btcDominance": 57.7
+  "btcDominance": 58.5
 }
