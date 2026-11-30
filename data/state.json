@@ -1,5 +1,23 @@
 {
-  "openPositions": [],
+  "openPositions": [
+    {
+      "id": "BTW_sE_1796006582232",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "coinId": "bitway",
+      "rank": 33,
+      "stratId": "sE",
+      "entryPrice": 1.657865280088657,
+      "entryTime": 1796006582232,
+      "entryDate": "2026-11-30T02:43:02.232Z",
+      "entrySignal": "Golden Cross 2д назад · EMA9=1.1809 > EMA21=1.0326 · RSI=69 · Vol x2.1",
+      "strength": 88,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "CoinGecko",
+      "peakPnl": 0
+    }
+  ],
   "closedTrades": [
     {
       "id": "VVV_sM_1795690319475",
@@ -11383,14 +11401,14 @@
     "TRX_sM": 1793418843948,
     "U_sE": 1794462955291,
     "VVV_sM": 1796036485949,
-    "BTW_sE": 1795969671543
+    "BTW_sE": 1796006582232
   },
-  "scanCount": 3054,
+  "scanCount": 3055,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-11-29T23:38:08.735Z",
+  "lastScan": "2026-11-30T02:43:27.640Z",
   "lastReport": "2026-11-29T23:38:08.735Z",
   "marketRegime": "BEAR",
-  "fearGreed": 11,
+  "fearGreed": 19,
   "totalStats": {
     "trades": 488,
     "wins": 159,
@@ -11502,5 +11520,5 @@
       }
     }
   },
-  "btcDominance": 58.6
+  "btcDominance": 58.7
 }
