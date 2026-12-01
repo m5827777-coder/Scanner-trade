@@ -11408,10 +11408,10 @@
     "VVV_sM": 1796036485949,
     "BTW_sE": 1796006582232
   },
-  "scanCount": 3059,
+  "scanCount": 3060,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-01T02:38:48.723Z",
-  "lastReport": "2026-12-01T02:38:48.723Z",
+  "lastScan": "2026-12-01T13:48:18.771Z",
+  "lastReport": "2026-12-01T13:48:18.771Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
   "totalStats": {
@@ -11525,5 +11525,5 @@
       }
     }
   },
-  "btcDominance": 57.7
+  "btcDominance": 57.9
 }
