@@ -1,5 +1,23 @@
 {
-  "openPositions": [],
+  "openPositions": [
+    {
+      "id": "ALGO_sE_1796325268801",
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "coinId": "algorand",
+      "rank": 69,
+      "stratId": "sE",
+      "entryPrice": 0.10032,
+      "entryTime": 1796325268801,
+      "entryDate": "2026-12-03T19:14:28.801Z",
+      "entrySignal": "Golden Cross вчера · EMA9=0.0878 > EMA21=0.0852 · RSI=62 · Vol x1.3",
+      "strength": 80,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    }
+  ],
   "closedTrades": [
     {
       "id": "BTW_sE_1796006582232",
@@ -11308,7 +11326,7 @@
     "XLM_sE": 1789584360966,
     "INJ_sM": 1792326406449,
     "HBAR_sE": 1789727111768,
-    "ALGO_sE": 1789601892623,
+    "ALGO_sE": 1796325268801,
     "BNB_sM": 1794635840311,
     "BNB_sE": 1784631009103,
     "XLM_sM": 1791559240985,
@@ -11408,10 +11426,10 @@
     "VVV_sM": 1796036485949,
     "BTW_sE": 1796006582232
   },
-  "scanCount": 3064,
+  "scanCount": 3065,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-03T17:32:00.476Z",
-  "lastReport": "2026-12-03T17:32:00.476Z",
+  "lastScan": "2026-12-03T19:14:39.577Z",
+  "lastReport": "2026-12-03T19:14:39.577Z",
   "marketRegime": "BEAR_TREND",
   "fearGreed": 13,
   "totalStats": {
@@ -11525,5 +11543,5 @@
       }
     }
   },
-  "btcDominance": 55.8
+  "btcDominance": 55.2
 }
