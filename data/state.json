@@ -1,23 +1,6 @@
 {
   "openPositions": [
     {
-      "id": "ALGO_sE_1796325268801",
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "coinId": "algorand",
-      "rank": 69,
-      "stratId": "sE",
-      "entryPrice": 0.10032,
-      "entryTime": 1796325268801,
-      "entryDate": "2026-12-03T19:14:28.801Z",
-      "entrySignal": "Golden Cross вчера · EMA9=0.0878 > EMA21=0.0852 · RSI=62 · Vol x1.3",
-      "strength": 80,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "STRK_sE_1796483024733",
       "symbol": "STRK",
       "name": "Starknet",
@@ -36,6 +19,29 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "ALGO_sE_1796325268801",
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "coinId": "algorand",
+      "rank": 69,
+      "stratId": "sE",
+      "entryPrice": 0.10032,
+      "entryTime": 1796325268801,
+      "entryDate": "2026-12-03T19:14:28.801Z",
+      "entrySignal": "Golden Cross вчера · EMA9=0.0878 > EMA21=0.0852 · RSI=62 · Vol x1.3",
+      "strength": 80,
+      "regime": "BEAR_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 0.12717,
+      "exitTime": 1796491501586,
+      "exitReason": "✅ TP +15%",
+      "pnl": 26.76435406698564,
+      "pnlUsd": 26.76435406698564,
+      "total": 126.76435406698565
+    },
     {
       "id": "BTW_sE_1796006582232",
       "symbol": "BTW",
@@ -11444,18 +11450,18 @@
     "BTW_sE": 1796006582232,
     "STRK_sE": 1796483024733
   },
-  "scanCount": 3072,
+  "scanCount": 3073,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-05T15:03:45.870Z",
+  "lastScan": "2026-12-05T17:25:35.898Z",
   "lastReport": "2026-12-05T15:03:45.870Z",
   "marketRegime": "BEAR_TREND",
   "fearGreed": 9,
   "totalStats": {
-    "trades": 489,
-    "wins": 160,
+    "trades": 490,
+    "wins": 161,
     "losses": 329,
-    "totalPnl": 82.84113523895988,
-    "invested": 48900
+    "totalPnl": 109.60548930594553,
+    "invested": 49000
   },
   "byStrategy": {
     "sR": {
@@ -11464,9 +11470,9 @@
       "pnl": -71.410884298642
     },
     "sE": {
-      "trades": 274,
-      "wins": 85,
-      "pnl": 155.6083437553453
+      "trades": 275,
+      "wins": 86,
+      "pnl": 182.37269782233093
     },
     "sM": {
       "trades": 85,
@@ -11533,9 +11539,9 @@
         "pnl": -52.029195655804884
       },
       "sE": {
-        "trades": 17,
-        "wins": 1,
-        "pnl": -104.72841887073965
+        "trades": 18,
+        "wins": 2,
+        "pnl": -77.96406480375401
       },
       "sM": {
         "trades": 4,
