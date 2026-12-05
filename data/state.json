@@ -1,6 +1,42 @@
 {
   "openPositions": [
     {
+      "id": "BTW_sM_1796512862108",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "coinId": "bitway",
+      "rank": 27,
+      "stratId": "sM",
+      "entryPrice": 2.604572057090733,
+      "entryTime": 1796512862108,
+      "entryDate": "2026-12-05T23:21:02.108Z",
+      "entrySignal": "Пробой 20d max $2.4137 на +7.9% · Объём x1.7 · RSI=72",
+      "strength": 87,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "CoinGecko",
+      "peakPnl": 0
+    },
+    {
+      "id": "ALGO_sE_1796512870632",
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "coinId": "algorand",
+      "rank": 55,
+      "stratId": "sE",
+      "entryPrice": 0.127,
+      "entryTime": 1796512870632,
+      "entryDate": "2026-12-05T23:21:10.632Z",
+      "entrySignal": "Golden Cross 3д назад · EMA9=0.1004 > EMA21=0.0916 · RSI=73 · Vol x1.4",
+      "strength": 77,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    }
+  ],
+  "closedTrades": [
+    {
       "id": "STRK_sE_1796483024733",
       "symbol": "STRK",
       "name": "Starknet",
@@ -12,13 +48,17 @@
       "entryDate": "2026-12-05T15:03:44.733Z",
       "entrySignal": "Golden Cross сегодня · EMA9=0.0344 > EMA21=0.0338 · RSI=64 · Vol x3.4",
       "strength": 92,
-      "regime": "BULL_TREND",
+      "regime": "BEAR_TREND",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 0.0582,
+      "exitTime": 1796512851892,
+      "exitReason": "✅ TP +15%",
+      "pnl": 28.02463704355478,
+      "pnlUsd": 28.02463704355478,
+      "total": 128.02463704355478
+    },
     {
       "id": "ALGO_sE_1796325268801",
       "symbol": "ALGO",
@@ -11349,7 +11389,7 @@
     "XLM_sE": 1789584360966,
     "INJ_sM": 1792326406449,
     "HBAR_sE": 1789727111768,
-    "ALGO_sE": 1796325268801,
+    "ALGO_sE": 1796512870632,
     "BNB_sM": 1794635840311,
     "BNB_sE": 1784631009103,
     "XLM_sM": 1791559240985,
@@ -11448,20 +11488,21 @@
     "U_sE": 1794462955291,
     "VVV_sM": 1796036485949,
     "BTW_sE": 1796006582232,
-    "STRK_sE": 1796483024733
+    "STRK_sE": 1796483024733,
+    "BTW_sM": 1796512862108
   },
-  "scanCount": 3073,
+  "scanCount": 3074,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-05T17:25:35.898Z",
-  "lastReport": "2026-12-05T15:03:45.870Z",
+  "lastScan": "2026-12-05T23:21:26.590Z",
+  "lastReport": "2026-12-05T23:21:26.590Z",
   "marketRegime": "BEAR_TREND",
   "fearGreed": 9,
   "totalStats": {
-    "trades": 490,
-    "wins": 161,
+    "trades": 491,
+    "wins": 162,
     "losses": 329,
-    "totalPnl": 109.60548930594553,
-    "invested": 49000
+    "totalPnl": 137.6301263495003,
+    "invested": 49100
   },
   "byStrategy": {
     "sR": {
@@ -11470,9 +11511,9 @@
       "pnl": -71.410884298642
     },
     "sE": {
-      "trades": 275,
-      "wins": 86,
-      "pnl": 182.37269782233093
+      "trades": 276,
+      "wins": 87,
+      "pnl": 210.3973348658857
     },
     "sM": {
       "trades": 85,
@@ -11539,9 +11580,9 @@
         "pnl": -52.029195655804884
       },
       "sE": {
-        "trades": 18,
-        "wins": 2,
-        "pnl": -77.96406480375401
+        "trades": 19,
+        "wins": 3,
+        "pnl": -49.93942776019924
       },
       "sM": {
         "trades": 4,
@@ -11567,5 +11608,5 @@
       }
     }
   },
-  "btcDominance": 53.1
+  "btcDominance": 52.9
 }
