@@ -16,6 +16,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "STRK_sE_1796483024733",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "coinId": "starknet",
+      "rank": 100,
+      "stratId": "sE",
+      "entryPrice": 0.04546,
+      "entryTime": 1796483024733,
+      "entryDate": "2026-12-05T15:03:44.733Z",
+      "entrySignal": "Golden Cross сегодня · EMA9=0.0344 > EMA21=0.0338 · RSI=64 · Vol x3.4",
+      "strength": 92,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11424,12 +11441,13 @@
     "TRX_sM": 1793418843948,
     "U_sE": 1794462955291,
     "VVV_sM": 1796036485949,
-    "BTW_sE": 1796006582232
+    "BTW_sE": 1796006582232,
+    "STRK_sE": 1796483024733
   },
-  "scanCount": 3071,
+  "scanCount": 3072,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-05T08:30:52.691Z",
-  "lastReport": "2026-12-05T08:30:52.691Z",
+  "lastScan": "2026-12-05T15:03:45.870Z",
+  "lastReport": "2026-12-05T15:03:45.870Z",
   "marketRegime": "BEAR_TREND",
   "fearGreed": 9,
   "totalStats": {
@@ -11543,5 +11561,5 @@
       }
     }
   },
-  "btcDominance": 53.4
+  "btcDominance": 53.1
 }
