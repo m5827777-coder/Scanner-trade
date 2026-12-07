@@ -1,5 +1,6 @@
 {
-  "openPositions": [
+  "openPositions": [],
+  "closedTrades": [
     {
       "id": "ALGO_sE_1796512870632",
       "symbol": "ALGO",
@@ -12,13 +13,17 @@
       "entryDate": "2026-12-05T23:21:10.632Z",
       "entrySignal": "Golden Cross 3д назад · EMA9=0.1004 > EMA21=0.0916 · RSI=73 · Vol x1.4",
       "strength": 77,
-      "regime": "BULL_TREND",
+      "regime": "BEAR_TREND",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 0.117,
+      "exitTime": 1796644865353,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -7.874015748031492,
+      "pnlUsd": -7.874015748031492,
+      "total": 92.1259842519685
+    },
     {
       "id": "STRK_sE_1796514275577",
       "symbol": "STRK",
@@ -11418,7 +11423,7 @@
     "XLM_sE": 1789584360966,
     "INJ_sM": 1792326406449,
     "HBAR_sE": 1789727111768,
-    "ALGO_sE": 1796512870632,
+    "ALGO_sE": 1796724065353,
     "BNB_sM": 1794635840311,
     "BNB_sE": 1784631009103,
     "XLM_sM": 1791559240985,
@@ -11520,18 +11525,18 @@
     "STRK_sE": 1796690139102,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3083,
+  "scanCount": 3084,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-07T05:48:59.996Z",
-  "lastReport": "2026-12-07T05:48:59.996Z",
+  "lastScan": "2026-12-07T12:01:38.204Z",
+  "lastReport": "2026-12-07T12:01:38.204Z",
   "marketRegime": "BEAR_TREND",
   "fearGreed": 6,
   "totalStats": {
-    "trades": 493,
+    "trades": 494,
     "wins": 162,
-    "losses": 331,
-    "totalPnl": 117.729409753809,
-    "invested": 49300
+    "losses": 332,
+    "totalPnl": 109.8553940057775,
+    "invested": 49400
   },
   "byStrategy": {
     "sR": {
@@ -11540,9 +11545,9 @@
       "pnl": -71.410884298642
     },
     "sE": {
-      "trades": 277,
+      "trades": 278,
       "wins": 87,
-      "pnl": 200.27054140575893
+      "pnl": 192.39652565772744
     },
     "sM": {
       "trades": 86,
@@ -11609,9 +11614,9 @@
         "pnl": -52.029195655804884
       },
       "sE": {
-        "trades": 20,
+        "trades": 21,
         "wins": 3,
-        "pnl": -60.06622122032603
+        "pnl": -67.94023696835752
       },
       "sM": {
         "trades": 5,
@@ -11637,5 +11642,5 @@
       }
     }
   },
-  "btcDominance": 54.2
+  "btcDominance": 55
 }
