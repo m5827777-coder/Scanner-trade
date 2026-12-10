@@ -1,5 +1,23 @@
 {
-  "openPositions": [],
+  "openPositions": [
+    {
+      "id": "VVV_sE_1796900395814",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "coinId": "venice-token",
+      "rank": 55,
+      "stratId": "sE",
+      "entryPrice": 25.58,
+      "entryTime": 1796900395814,
+      "entryDate": "2026-12-10T10:59:55.814Z",
+      "entrySignal": "EMA начало расхождения · EMA9=24.0310 > EMA21=23.7286 · RSI=55 · Vol x1.1",
+      "strength": 74,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    }
+  ],
   "closedTrades": [
     {
       "id": "STRK_sE_1796722163425",
@@ -11538,7 +11556,7 @@
     "RAY_sM": 1791559244647,
     "ATOM_sM": 1791933398847,
     "APT_sM": 1791911188588,
-    "VVV_sE": 1795769498697,
+    "VVV_sE": 1796900395814,
     "XDC_sE": 1793411958301,
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
@@ -11548,10 +11566,10 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3094,
+  "scanCount": 3095,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-10T02:11:23.398Z",
-  "lastReport": "2026-12-10T02:11:23.398Z",
+  "lastScan": "2026-12-10T11:00:13.489Z",
+  "lastReport": "2026-12-10T11:00:13.489Z",
   "marketRegime": "BEAR_TREND",
   "fearGreed": 5,
   "totalStats": {
@@ -11665,5 +11683,5 @@
       }
     }
   },
-  "btcDominance": 54.9
+  "btcDominance": 55.3
 }
