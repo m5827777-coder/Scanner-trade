@@ -1,5 +1,6 @@
 {
-  "openPositions": [
+  "openPositions": [],
+  "closedTrades": [
     {
       "id": "VVV_sE_1796900395814",
       "symbol": "VVV",
@@ -12,13 +13,17 @@
       "entryDate": "2026-12-10T10:59:55.814Z",
       "entrySignal": "EMA начало расхождения · EMA9=24.0310 > EMA21=23.7286 · RSI=55 · Vol x1.1",
       "strength": 74,
-      "regime": "BULL_TREND",
+      "regime": "BEAR_TREND",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 22.58,
+      "exitTime": 1796962430185,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -11.727912431587178,
+      "pnlUsd": -11.727912431587178,
+      "total": 88.27208756841281
+    },
     {
       "id": "STRK_sE_1796722163425",
       "symbol": "STRK",
@@ -11556,7 +11561,7 @@
     "RAY_sM": 1791559244647,
     "ATOM_sM": 1791933398847,
     "APT_sM": 1791911188588,
-    "VVV_sE": 1796900395814,
+    "VVV_sE": 1797041630185,
     "XDC_sE": 1793411958301,
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
@@ -11566,18 +11571,18 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3096,
+  "scanCount": 3097,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-10T21:50:47.002Z",
-  "lastReport": "2026-12-10T21:50:47.002Z",
-  "marketRegime": "BEAR",
+  "lastScan": "2026-12-11T04:14:24.726Z",
+  "lastReport": "2026-12-11T04:14:24.726Z",
+  "marketRegime": "BEAR_TREND",
   "fearGreed": 5,
   "totalStats": {
-    "trades": 495,
+    "trades": 496,
     "wins": 162,
-    "losses": 333,
-    "totalPnl": 98.74225864414514,
-    "invested": 49500
+    "losses": 334,
+    "totalPnl": 87.01434621255797,
+    "invested": 49600
   },
   "byStrategy": {
     "sR": {
@@ -11586,9 +11591,9 @@
       "pnl": -71.410884298642
     },
     "sE": {
-      "trades": 279,
+      "trades": 280,
       "wins": 87,
-      "pnl": 181.2833902960951
+      "pnl": 169.5554778645079
     },
     "sM": {
       "trades": 86,
@@ -11655,9 +11660,9 @@
         "pnl": -52.029195655804884
       },
       "sE": {
-        "trades": 22,
+        "trades": 23,
         "wins": 3,
-        "pnl": -79.05337232998988
+        "pnl": -90.78128476157707
       },
       "sM": {
         "trades": 5,
@@ -11683,5 +11688,5 @@
       }
     }
   },
-  "btcDominance": 54.3
+  "btcDominance": 54.1
 }
