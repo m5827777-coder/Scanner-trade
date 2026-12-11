@@ -170166,3 +170166,25 @@ FetchError: request to https://api.telegram.org/bot8534041604:AAHDJsogF5XE1KrHY1
 [2026-12-11 13:17:05 UTC] 📧 6h report sent
 [2026-12-11 13:17:05 UTC] 
 📊 ИТОГ: WR=32.7% PnL=$87.01 Trades=496
+[2026-12-11 20:54:00 UTC] ════════════════════════════════════════════════════
+[2026-12-11 20:54:00 UTC] 🤖 Bot v6 | action=scan | report=false
+[2026-12-11 20:54:00 UTC] ════════════════════════════════════════════════════
+[2026-12-11 20:54:00 UTC] 📡 Scan #3099
+[2026-12-11 20:54:00 UTC] [TG POLL] getUpdates offset=933266562
+[2026-12-11 20:54:01 UTC] [TG POLL] нет новых апдейтов
+[2026-12-11 20:54:01 UTC] 📊 BTC Dom=54%
+[2026-12-11 20:54:01 UTC] [PARAMS] Перечитаны из /home/runner/work/Scanner-trade/Scanner-trade/bot/params.json
+[2026-12-11 20:54:01 UTC] 🌡 F&G=5 Regime=BULL_TREND Open=0
+[2026-12-11 20:54:01 UTC] 🔎 Загружаю топ-100 с CoinGecko...
+[2026-12-11 20:54:01 UTC] ✓ CoinGecko: 82 токенов. Проверяю входы...
+[2026-12-11 20:54:02 UTC]   📈 ENTRY ETH/sR [BULL_TREND] via OKX: Ротация #2 ETH: BTC Dom=54% · Коррекция -15.4% · RSI=36 @ $1437.02
+[2026-12-11 20:54:07 UTC]   ⏭ XMR: нет данных (monero)
+[2026-12-11 20:54:07 UTC]   ⏭ WBT: нет данных (whitebit)
+[2026-12-11 20:54:09 UTC]   📈 ENTRY BCH/sR [BULL_TREND] via OKX: Ротация #22 BCH: BTC Dom=54% · Коррекция -13.2% · RSI=42 @ $188.7
+[2026-12-11 20:54:11 UTC]   ⏭ BTW: нет данных (bitway)
+[2026-12-11 20:54:11 UTC]   📈 ENTRY LTC/sR [BULL_TREND] via OKX: Ротация #25 LTC: BTC Dom=54% · Коррекция -12.9% · RSI=44 @ $38.53
+[2026-12-11 20:54:12 UTC] ✅ Данные: 18 токенов OK, 3 недоступно | Открыто: 3 | Всего: 3
+[2026-12-11 20:54:13 UTC] [EMAIL] ✅ → m5827777@gmail.com
+[2026-12-11 20:54:14 UTC] 📧 6h report sent
+[2026-12-11 20:54:14 UTC] 
+📊 ИТОГ: WR=32.7% PnL=$87.01 Trades=496
