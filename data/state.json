@@ -1,22 +1,6 @@
 {
-  "openPositions": [
-    {
-      "id": "ETH_sR_1797022442446",
-      "symbol": "ETH",
-      "name": "Ethereum",
-      "coinId": "ethereum",
-      "rank": 2,
-      "stratId": "sR",
-      "entryPrice": 1437.02,
-      "entryTime": 1797022442446,
-      "entryDate": "2026-12-11T20:54:02.446Z",
-      "entrySignal": "Ротация #2 ETH: BTC Dom=54% · Коррекция -15.4% · RSI=36",
-      "strength": 86,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
+  "openPositions": [],
+  "closedTrades": [
     {
       "id": "BCH_sR_1797022449391",
       "symbol": "BCH",
@@ -29,13 +13,40 @@
       "entryDate": "2026-12-11T20:54:09.391Z",
       "entrySignal": "Ротация #22 BCH: BTC Dom=54% · Коррекция -13.2% · RSI=42",
       "strength": 72,
-      "regime": "BULL_TREND",
+      "regime": "BEAR",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 175.27,
+      "exitTime": 1797449894301,
+      "exitReason": "🛑 SL -5%",
+      "pnl": -7.117117117117106,
+      "pnlUsd": -7.117117117117106,
+      "total": 92.8828828828829
+    },
+    {
+      "id": "ETH_sR_1797022442446",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "coinId": "ethereum",
+      "rank": 2,
+      "stratId": "sR",
+      "entryPrice": 1437.02,
+      "entryTime": 1797022442446,
+      "entryDate": "2026-12-11T20:54:02.446Z",
+      "entrySignal": "Ротация #2 ETH: BTC Dom=54% · Коррекция -15.4% · RSI=36",
+      "strength": 86,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 1343.56,
+      "exitTime": 1797449893545,
+      "exitReason": "🛑 SL -5%",
+      "pnl": -6.503736899973559,
+      "pnlUsd": -6.503736899973559,
+      "total": 93.49626310002644
+    },
     {
       "id": "LTC_sR_1797022451866",
       "symbol": "LTC",
@@ -11495,7 +11506,7 @@
     "SOL_sR": 1780495956417,
     "ADA_sR": 1792111780139,
     "HYPE_sR": 1784322736769,
-    "BCH_sR": 1797022449391,
+    "BCH_sR": 1797529094301,
     "XLM_sR": 1788285126381,
     "UNI_sR": 1779554027073,
     "DOT_sR": 1779554029231,
@@ -11518,7 +11529,7 @@
     "ATOM_sR": 1780410209384,
     "FIGR_HELOC_sE": 1795567460838,
     "XMR_sR": 1781845530762,
-    "ETH_sR": 1797022442446,
+    "ETH_sR": 1797529093545,
     "LTC_sR": 1797022451866,
     "DOGE_sR": 1789577120835,
     "XRP_sR": 1789577117023,
@@ -11652,24 +11663,24 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3112,
+  "scanCount": 3113,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-16T09:39:25.488Z",
-  "lastReport": "2026-12-16T08:19:00.042Z",
-  "marketRegime": "BEAR_TREND",
+  "lastScan": "2026-12-16T19:38:53.001Z",
+  "lastReport": "2026-12-16T19:38:53.001Z",
+  "marketRegime": "BEAR",
   "fearGreed": 6,
   "totalStats": {
-    "trades": 498,
+    "trades": 500,
     "wins": 163,
-    "losses": 335,
-    "totalPnl": 88.48463419798313,
-    "invested": 49800
+    "losses": 337,
+    "totalPnl": 74.86378018089246,
+    "invested": 50000
   },
   "byStrategy": {
     "sR": {
-      "trades": 131,
+      "trades": 133,
       "wins": 51,
-      "pnl": -61.548439450471754
+      "pnl": -75.16929346756241
     },
     "sE": {
       "trades": 281,
@@ -11719,9 +11730,9 @@
     },
     "BEAR": {
       "sR": {
-        "trades": 38,
+        "trades": 40,
         "wins": 7,
-        "pnl": -114.82673964839331
+        "pnl": -128.447593665484
       },
       "sM": {
         "trades": 12,
@@ -11769,5 +11780,5 @@
       }
     }
   },
-  "btcDominance": 53
+  "btcDominance": 53.1
 }
