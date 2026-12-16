@@ -33,7 +33,9 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
-    },
+    }
+  ],
+  "closedTrades": [
     {
       "id": "LTC_sR_1797022451866",
       "symbol": "LTC",
@@ -46,13 +48,17 @@
       "entryDate": "2026-12-11T20:54:11.866Z",
       "entrySignal": "Ротация #25 LTC: BTC Dom=54% · Коррекция -12.9% · RSI=44",
       "strength": 71,
-      "regime": "BULL_TREND",
+      "regime": "BEAR_TREND",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 42.33,
+      "exitTime": 1797409102218,
+      "exitReason": "Возврат к 14d max $42.5400",
+      "pnl": 9.862444848170249,
+      "pnlUsd": 9.862444848170249,
+      "total": 109.86244484817024
+    },
     {
       "id": "PI_sE_1797229610373",
       "symbol": "PI",
@@ -11646,24 +11652,24 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3110,
+  "scanCount": 3111,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-15T21:54:38.600Z",
-  "lastReport": "2026-12-15T21:54:38.600Z",
+  "lastScan": "2026-12-16T08:19:00.043Z",
+  "lastReport": "2026-12-16T08:19:00.042Z",
   "marketRegime": "BEAR_TREND",
-  "fearGreed": 5,
+  "fearGreed": 6,
   "totalStats": {
-    "trades": 497,
-    "wins": 162,
+    "trades": 498,
+    "wins": 163,
     "losses": 335,
-    "totalPnl": 78.62218934981287,
-    "invested": 49700
+    "totalPnl": 88.48463419798313,
+    "invested": 49800
   },
   "byStrategy": {
     "sR": {
-      "trades": 130,
-      "wins": 50,
-      "pnl": -71.410884298642
+      "trades": 131,
+      "wins": 51,
+      "pnl": -61.548439450471754
     },
     "sE": {
       "trades": 281,
@@ -11730,9 +11736,9 @@
     },
     "BEAR_TREND": {
       "sR": {
-        "trades": 12,
-        "wins": 1,
-        "pnl": -52.029195655804884
+        "trades": 13,
+        "wins": 2,
+        "pnl": -42.166750807634635
       },
       "sE": {
         "trades": 23,
@@ -11763,5 +11769,5 @@
       }
     }
   },
-  "btcDominance": 53.6
+  "btcDominance": 53.2
 }
