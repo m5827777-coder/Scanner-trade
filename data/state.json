@@ -1,5 +1,23 @@
 {
-  "openPositions": [],
+  "openPositions": [
+    {
+      "id": "PEPE_sE_1797509676700",
+      "symbol": "PEPE",
+      "name": "Pepe",
+      "coinId": "pepe",
+      "rank": 47,
+      "stratId": "sE",
+      "entryPrice": 0.0000038787,
+      "entryTime": 1797509676700,
+      "entryDate": "2026-12-17T12:14:36.700Z",
+      "entrySignal": "Golden Cross сегодня · EMA9=0.0000 > EMA21=0.0000 · RSI=53 · Vol x1.5",
+      "strength": 88,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    }
+  ],
   "closedTrades": [
     {
       "id": "BCH_sR_1797022449391",
@@ -11590,7 +11608,7 @@
     "LEO_sE": 1795095290997,
     "ICP_sM": 1784300180465,
     "POL_sE": 1787457765203,
-    "PEPE_sE": 1792885779911,
+    "PEPE_sE": 1797509676700,
     "GRAM_sR": 1784307697586,
     "PUMP_sE": 1790578138743,
     "LINK_sE": 1791542364023,
@@ -11663,10 +11681,10 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3117,
+  "scanCount": 3118,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-17T07:01:32.923Z",
-  "lastReport": "2026-12-17T04:21:11.251Z",
+  "lastScan": "2026-12-17T12:14:57.632Z",
+  "lastReport": "2026-12-17T12:14:57.632Z",
   "marketRegime": "BEAR",
   "fearGreed": 8,
   "totalStats": {
@@ -11780,5 +11798,5 @@
       }
     }
   },
-  "btcDominance": 53.4
+  "btcDominance": 53.5
 }
