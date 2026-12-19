@@ -16,6 +16,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "WLD_sM_1797679410081",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "coinId": "worldcoin-wld",
+      "rank": 68,
+      "stratId": "sM",
+      "entryPrice": 0.2565,
+      "entryTime": 1797679410081,
+      "entryDate": "2026-12-19T11:23:30.081Z",
+      "entrySignal": "Пробой 20d max $0.2532 на +1.3% · Объём x1.8 · RSI=57",
+      "strength": 75,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11584,7 +11601,7 @@
     "BNB_sE": 1784631009103,
     "XLM_sM": 1791559240985,
     "RAIN_sE": 1788212259153,
-    "WLD_sM": 1790644147775,
+    "WLD_sM": 1797679410081,
     "NIGHT_sE": 1795317306709,
     "ONDO_sE": 1789699628274,
     "ZEC_sE": 1794257964196,
@@ -11681,10 +11698,10 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3134,
+  "scanCount": 3135,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-19T06:37:53.392Z",
-  "lastReport": "2026-12-19T03:36:19.903Z",
+  "lastScan": "2026-12-19T11:23:42.701Z",
+  "lastReport": "2026-12-19T11:23:42.701Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
   "totalStats": {
