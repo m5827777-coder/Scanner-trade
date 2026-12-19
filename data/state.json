@@ -11698,9 +11698,9 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254
   },
-  "scanCount": 3140,
+  "scanCount": 3141,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-19T20:49:10.325Z",
+  "lastScan": "2026-12-19T23:10:58.804Z",
   "lastReport": "2026-12-19T20:49:10.325Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
@@ -11815,5 +11815,5 @@
       }
     }
   },
-  "btcDominance": 53.5
+  "btcDominance": 53.4
 }
