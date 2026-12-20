@@ -67,6 +67,40 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "VVV_sE_1797800394792",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "coinId": "venice-token",
+      "rank": 49,
+      "stratId": "sE",
+      "entryPrice": 31.933,
+      "entryTime": 1797800394792,
+      "entryDate": "2026-12-20T20:59:54.792Z",
+      "entrySignal": "Golden Cross 3д назад · EMA9=26.7775 > EMA21=25.0607 · RSI=71 · Vol x1.7",
+      "strength": 80,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "Bybit",
+      "peakPnl": 0
+    },
+    {
+      "id": "JST_sE_1797800399015",
+      "symbol": "JST",
+      "name": "JUST",
+      "coinId": "just",
+      "rank": 57,
+      "stratId": "sE",
+      "entryPrice": 0.15953,
+      "entryTime": 1797800399015,
+      "entryDate": "2026-12-20T20:59:59.015Z",
+      "entrySignal": "Golden Cross 8д назад · EMA9=0.1575 > EMA21=0.1536 · RSI=59 · Vol x2.0",
+      "strength": 78,
+      "regime": "BULL",
+      "size": 100,
+      "src": "Bybit",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11722,7 +11756,7 @@
     "RAY_sM": 1791559244647,
     "ATOM_sM": 1791933398847,
     "APT_sM": 1791911188588,
-    "VVV_sE": 1797041630185,
+    "VVV_sE": 1797800394792,
     "XDC_sE": 1793411958301,
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
@@ -11730,12 +11764,13 @@
     "VVV_sM": 1796036485949,
     "BTW_sE": 1796006582232,
     "STRK_sE": 1796849832072,
-    "BTW_sM": 1796690138254
+    "BTW_sM": 1796690138254,
+    "JST_sE": 1797800399015
   },
-  "scanCount": 3149,
+  "scanCount": 3150,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-20T20:47:57.881Z",
-  "lastReport": "2026-12-20T16:41:25.472Z",
+  "lastScan": "2026-12-20T21:00:46.209Z",
+  "lastReport": "2026-12-20T21:00:46.209Z",
   "marketRegime": "BEAR",
   "fearGreed": 13,
   "totalStats": {
