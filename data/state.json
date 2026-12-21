@@ -35,40 +35,6 @@
       "peakPnl": 0
     },
     {
-      "id": "MORPHO_sE_1797736723353",
-      "symbol": "MORPHO",
-      "name": "Morpho",
-      "coinId": "morpho",
-      "rank": 58,
-      "stratId": "sE",
-      "entryPrice": 1.7212,
-      "entryTime": 1797736723353,
-      "entryDate": "2026-12-20T03:18:43.353Z",
-      "entrySignal": "Golden Cross сегодня · EMA9=1.4998 > EMA21=1.4735 · RSI=62 · Vol x1.1",
-      "strength": 81,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
-      "id": "VVV_sE_1797800394792",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "coinId": "venice-token",
-      "rank": 49,
-      "stratId": "sE",
-      "entryPrice": 31.933,
-      "entryTime": 1797800394792,
-      "entryDate": "2026-12-20T20:59:54.792Z",
-      "entrySignal": "Golden Cross 3д назад · EMA9=26.7775 > EMA21=25.0607 · RSI=71 · Vol x1.7",
-      "strength": 80,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "Bybit",
-      "peakPnl": 0
-    },
-    {
       "id": "JST_sE_1797800399015",
       "symbol": "JST",
       "name": "JUST",
@@ -87,6 +53,52 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "VVV_sE_1797800394792",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "coinId": "venice-token",
+      "rank": 49,
+      "stratId": "sE",
+      "entryPrice": 31.933,
+      "entryTime": 1797800394792,
+      "entryDate": "2026-12-20T20:59:54.792Z",
+      "entrySignal": "Golden Cross 3д назад · EMA9=26.7775 > EMA21=25.0607 · RSI=71 · Vol x1.7",
+      "strength": 80,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "Bybit",
+      "peakPnl": 0,
+      "exitPrice": 29.73,
+      "exitTime": 1797861611322,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -6.898819403125292,
+      "pnlUsd": -6.898819403125292,
+      "total": 93.10118059687471
+    },
+    {
+      "id": "MORPHO_sE_1797736723353",
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "coinId": "morpho",
+      "rank": 58,
+      "stratId": "sE",
+      "entryPrice": 1.7212,
+      "entryTime": 1797736723353,
+      "entryDate": "2026-12-20T03:18:43.353Z",
+      "entrySignal": "Golden Cross сегодня · EMA9=1.4998 > EMA21=1.4735 · RSI=62 · Vol x1.1",
+      "strength": 81,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 1.613,
+      "exitTime": 1797861610269,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -6.2863118754357465,
+      "pnlUsd": -6.2863118754357465,
+      "total": 93.71368812456426
+    },
     {
       "id": "WLD_sM_1797679410081",
       "symbol": "WLD",
@@ -11661,7 +11673,7 @@
     "ICP_sR": 1779986502655,
     "WLD_sE": 1792875904162,
     "JUP_sE": 1787756415402,
-    "MORPHO_sE": 1797736723353,
+    "MORPHO_sE": 1797940810269,
     "TON_sE": 1780599053641,
     "OKB_sE": 1785071279484,
     "FET_sE": 1780634934681,
@@ -11762,7 +11774,7 @@
     "RAY_sM": 1791559244647,
     "ATOM_sM": 1791933398847,
     "APT_sM": 1791911188588,
-    "VVV_sE": 1797800394792,
+    "VVV_sE": 1797940811322,
     "XDC_sE": 1793411958301,
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
@@ -11773,18 +11785,18 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3154,
+  "scanCount": 3155,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-21T10:58:14.226Z",
-  "lastReport": "2026-12-21T10:58:14.226Z",
+  "lastScan": "2026-12-21T14:00:59.825Z",
+  "lastReport": "2026-12-21T14:00:59.825Z",
   "marketRegime": "BEAR",
   "fearGreed": 14,
   "totalStats": {
-    "trades": 501,
+    "trades": 503,
     "wins": 163,
-    "losses": 338,
-    "totalPnl": 67.3784000639334,
-    "invested": 50100
+    "losses": 340,
+    "totalPnl": 54.19326878537236,
+    "invested": 50300
   },
   "byStrategy": {
     "sR": {
@@ -11793,9 +11805,9 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 281,
+      "trades": 283,
       "wins": 87,
-      "pnl": 161.1633210017628
+      "pnl": 147.97818972320175
     },
     "sM": {
       "trades": 87,
@@ -11850,9 +11862,9 @@
         "pnl": -70.85471034099666
       },
       "sE": {
-        "trades": 69,
+        "trades": 71,
         "wins": 14,
-        "pnl": -150.29907881291385
+        "pnl": -163.4842100914749
       }
     },
     "BEAR_TREND": {
@@ -11890,5 +11902,5 @@
       }
     }
   },
-  "btcDominance": 53.9
+  "btcDominance": 54
 }
