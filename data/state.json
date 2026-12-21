@@ -18,23 +18,6 @@
       "peakPnl": 0
     },
     {
-      "id": "WLD_sM_1797679410081",
-      "symbol": "WLD",
-      "name": "Worldcoin",
-      "coinId": "worldcoin-wld",
-      "rank": 68,
-      "stratId": "sM",
-      "entryPrice": 0.2565,
-      "entryTime": 1797679410081,
-      "entryDate": "2026-12-19T11:23:30.081Z",
-      "entrySignal": "Пробой 20d max $0.2532 на +1.3% · Объём x1.8 · RSI=57",
-      "strength": 75,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "ENA_sE_1797736717955",
       "symbol": "ENA",
       "name": "Ethena",
@@ -104,6 +87,29 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "WLD_sM_1797679410081",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "coinId": "worldcoin-wld",
+      "rank": 68,
+      "stratId": "sM",
+      "entryPrice": 0.2565,
+      "entryTime": 1797679410081,
+      "entryDate": "2026-12-19T11:23:30.081Z",
+      "entrySignal": "Пробой 20d max $0.2532 на +1.3% · Объём x1.8 · RSI=57",
+      "strength": 75,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 0.2373,
+      "exitTime": 1797850656643,
+      "exitReason": "🛑 SL -7%",
+      "pnl": -7.485380116959062,
+      "pnlUsd": -7.485380116959062,
+      "total": 92.51461988304094
+    },
     {
       "id": "BCH_sR_1797022449391",
       "symbol": "BCH",
@@ -11669,7 +11675,7 @@
     "BNB_sE": 1784631009103,
     "XLM_sM": 1791559240985,
     "RAIN_sE": 1788212259153,
-    "WLD_sM": 1797679410081,
+    "WLD_sM": 1797929856643,
     "NIGHT_sE": 1795317306709,
     "ONDO_sE": 1789699628274,
     "ZEC_sE": 1794257964196,
@@ -11767,18 +11773,18 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3153,
+  "scanCount": 3154,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-21T03:40:46.377Z",
-  "lastReport": "2026-12-21T03:40:46.377Z",
+  "lastScan": "2026-12-21T10:58:14.226Z",
+  "lastReport": "2026-12-21T10:58:14.226Z",
   "marketRegime": "BEAR",
   "fearGreed": 14,
   "totalStats": {
-    "trades": 500,
+    "trades": 501,
     "wins": 163,
-    "losses": 337,
-    "totalPnl": 74.86378018089246,
-    "invested": 50000
+    "losses": 338,
+    "totalPnl": 67.3784000639334,
+    "invested": 50100
   },
   "byStrategy": {
     "sR": {
@@ -11792,9 +11798,9 @@
       "pnl": 161.1633210017628
     },
     "sM": {
-      "trades": 86,
+      "trades": 87,
       "wins": 25,
-      "pnl": -11.130247353307803
+      "pnl": -18.615627470266865
     }
   },
   "byRegime": {
@@ -11839,9 +11845,9 @@
         "pnl": -128.447593665484
       },
       "sM": {
-        "trades": 12,
+        "trades": 13,
         "wins": 3,
-        "pnl": -63.3693302240376
+        "pnl": -70.85471034099666
       },
       "sE": {
         "trades": 69,
@@ -11884,5 +11890,5 @@
       }
     }
   },
-  "btcDominance": 54
+  "btcDominance": 53.9
 }
