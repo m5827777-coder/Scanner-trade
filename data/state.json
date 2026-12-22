@@ -33,6 +33,40 @@
       "size": 100,
       "src": "Bybit",
       "peakPnl": 0
+    },
+    {
+      "id": "CC_sE_1797945680716",
+      "symbol": "CC",
+      "name": "Canton",
+      "coinId": "canton-network",
+      "rank": 23,
+      "stratId": "sE",
+      "entryPrice": 0.08156,
+      "entryTime": 1797945680716,
+      "entryDate": "2026-12-22T13:21:20.716Z",
+      "entrySignal": "Golden Cross 3д назад · EMA9=0.0760 > EMA21=0.0746 · RSI=59 · Vol x1.4",
+      "strength": 77,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    },
+    {
+      "id": "WLD_sE_1797945694254",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "coinId": "worldcoin-wld",
+      "rank": 65,
+      "stratId": "sE",
+      "entryPrice": 0.243,
+      "entryTime": 1797945694254,
+      "entryDate": "2026-12-22T13:21:34.254Z",
+      "entrySignal": "Golden Cross 2д назад · EMA9=0.2310 > EMA21=0.2266 · RSI=53 · Vol x1.0",
+      "strength": 79,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11647,7 +11681,7 @@
     "ARB_sR": 1780410212169,
     "AVAX_sR": 1780495959104,
     "HBAR_sR": 1778752941540,
-    "CC_sE": 1792063114959,
+    "CC_sE": 1797945680716,
     "FLR_sE": 1791459927643,
     "XRP_sE": 1789824456808,
     "HYPE_sE": 1787168197411,
@@ -11677,7 +11711,7 @@
     "XMR_sE": 1794386001519,
     "ZEC_sM": 1791532946022,
     "ICP_sR": 1779986502655,
-    "WLD_sE": 1792875904162,
+    "WLD_sE": 1797945694254,
     "JUP_sE": 1787756415402,
     "MORPHO_sE": 1797940810269,
     "TON_sE": 1780599053641,
@@ -11791,10 +11825,10 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3160,
+  "scanCount": 3161,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-22T08:43:26.357Z",
-  "lastReport": "2026-12-22T05:55:45.493Z",
+  "lastScan": "2026-12-22T13:21:47.135Z",
+  "lastReport": "2026-12-22T13:21:47.135Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
   "totalStats": {
@@ -11908,5 +11942,5 @@
       }
     }
   },
-  "btcDominance": 54.3
+  "btcDominance": 54.2
 }
