@@ -67,6 +67,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "HYPE_sE_1798011912332",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "coinId": "hyperliquid",
+      "rank": 10,
+      "stratId": "sE",
+      "entryPrice": 66.842,
+      "entryTime": 1798011912332,
+      "entryDate": "2026-12-23T07:45:12.332Z",
+      "entrySignal": "Golden Cross 5д назад · EMA9=65.0342 > EMA21=63.9878 · RSI=55 · Vol x1.0",
+      "strength": 74,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11684,7 +11701,7 @@
     "CC_sE": 1797945680716,
     "FLR_sE": 1791459927643,
     "XRP_sE": 1789824456808,
-    "HYPE_sE": 1787168197411,
+    "HYPE_sE": 1798011912332,
     "LINK_sR": 1792074061675,
     "NEAR_sR": 1778862201360,
     "ATOM_sR": 1780410209384,
@@ -11825,9 +11842,9 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3166,
+  "scanCount": 3167,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-23T04:30:52.741Z",
+  "lastScan": "2026-12-23T07:45:45.818Z",
   "lastReport": "2026-12-23T04:30:52.741Z",
   "marketRegime": "BULL_TREND",
   "fearGreed": 10,
@@ -11942,5 +11959,5 @@
       }
     }
   },
-  "btcDominance": 53.8
+  "btcDominance": 53.9
 }
