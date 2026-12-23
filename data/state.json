@@ -101,6 +101,40 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "VVV_sE_1798038857706",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "coinId": "venice-token",
+      "rank": 51,
+      "stratId": "sE",
+      "entryPrice": 29.73,
+      "entryTime": 1798038857706,
+      "entryDate": "2026-12-23T15:14:17.706Z",
+      "entrySignal": "Golden Cross 6д назад · EMA9=27.9436 > EMA21=25.9957 · RSI=63 · Vol x1.0",
+      "strength": 72,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    },
+    {
+      "id": "MORPHO_sE_1798038861484",
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "coinId": "morpho",
+      "rank": 61,
+      "stratId": "sE",
+      "entryPrice": 1.5229,
+      "entryTime": 1798038861484,
+      "entryDate": "2026-12-23T15:14:21.484Z",
+      "entrySignal": "Golden Cross 4д назад · EMA9=1.5208 > EMA21=1.4882 · RSI=50 · Vol x1.1",
+      "strength": 62,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11747,7 +11781,7 @@
     "ICP_sR": 1779986502655,
     "WLD_sE": 1797945694254,
     "JUP_sE": 1787756415402,
-    "MORPHO_sE": 1797940810269,
+    "MORPHO_sE": 1798038861484,
     "TON_sE": 1780599053641,
     "OKB_sE": 1785071279484,
     "FET_sE": 1780634934681,
@@ -11848,7 +11882,7 @@
     "RAY_sM": 1791559244647,
     "ATOM_sM": 1791933398847,
     "APT_sM": 1791911188588,
-    "VVV_sE": 1797940811322,
+    "VVV_sE": 1798038857706,
     "XDC_sE": 1793411958301,
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
@@ -11859,9 +11893,9 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3168,
+  "scanCount": 3169,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-23T12:59:47.939Z",
+  "lastScan": "2026-12-23T15:14:37.479Z",
   "lastReport": "2026-12-23T12:59:47.939Z",
   "marketRegime": "BULL_TREND",
   "fearGreed": 10,
@@ -11976,5 +12010,5 @@
       }
     }
   },
-  "btcDominance": 53.9
+  "btcDominance": 53.8
 }
