@@ -11825,12 +11825,12 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3164,
+  "scanCount": 3165,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-22T22:42:03.918Z",
+  "lastScan": "2026-12-23T01:31:44.305Z",
   "lastReport": "2026-12-22T22:42:03.918Z",
   "marketRegime": "BULL_TREND",
-  "fearGreed": 12,
+  "fearGreed": 10,
   "totalStats": {
     "trades": 504,
     "wins": 163,
@@ -11942,5 +11942,5 @@
       }
     }
   },
-  "btcDominance": 54.1
+  "btcDominance": 53.9
 }
