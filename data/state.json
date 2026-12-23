@@ -135,6 +135,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "FIGR_HELOC_sE_1798064974204",
+      "symbol": "FIGR_HELOC",
+      "name": "Figure Heloc",
+      "coinId": "figure-heloc",
+      "rank": 8,
+      "stratId": "sE",
+      "entryPrice": 1.03423778759462,
+      "entryTime": 1798064974204,
+      "entryDate": "2026-12-23T22:29:34.204Z",
+      "entrySignal": "Golden Cross сегодня · EMA9=1.0313 > EMA21=1.0312 · RSI=51 · Vol x1.0",
+      "strength": 70,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "CoinGecko",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11756,7 +11773,7 @@
     "LINK_sR": 1792074061675,
     "NEAR_sR": 1778862201360,
     "ATOM_sR": 1780410209384,
-    "FIGR_HELOC_sE": 1795567460838,
+    "FIGR_HELOC_sE": 1798064974204,
     "XMR_sR": 1781845530762,
     "ETH_sR": 1797529093545,
     "LTC_sR": 1797022451866,
@@ -11893,10 +11910,10 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3170,
+  "scanCount": 3171,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-23T20:42:44.841Z",
-  "lastReport": "2026-12-23T20:42:44.841Z",
+  "lastScan": "2026-12-23T22:30:10.687Z",
+  "lastReport": "2026-12-23T22:30:10.687Z",
   "marketRegime": "BEAR",
   "fearGreed": 10,
   "totalStats": {
@@ -12010,5 +12027,5 @@
       }
     }
   },
-  "btcDominance": 53.8
+  "btcDominance": 53.7
 }
