@@ -86,23 +86,6 @@
       "peakPnl": 0
     },
     {
-      "id": "PUMP_sE_1798030775728",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "coinId": "pump-fun",
-      "rank": 67,
-      "stratId": "sE",
-      "entryPrice": 0.0026,
-      "entryTime": 1798030775728,
-      "entryDate": "2026-12-23T12:59:35.728Z",
-      "entrySignal": "Golden Cross 4д назад · EMA9=0.0026 > EMA21=0.0026 · RSI=49 · Vol x1.5",
-      "strength": 69,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "VVV_sE_1798038857706",
       "symbol": "VVV",
       "name": "Venice Token",
@@ -152,9 +135,49 @@
       "size": 100,
       "src": "CoinGecko",
       "peakPnl": 0
+    },
+    {
+      "id": "PUMP_sE_1798117563000",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "coinId": "pump-fun",
+      "rank": 62,
+      "stratId": "sE",
+      "entryPrice": 0.003005,
+      "entryTime": 1798117563000,
+      "entryDate": "2026-12-24T13:06:03.000Z",
+      "entrySignal": "Golden Cross 5д назад · EMA9=0.0027 > EMA21=0.0026 · RSI=60 · Vol x2.0",
+      "strength": 84,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
+    {
+      "id": "PUMP_sE_1798030775728",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "coinId": "pump-fun",
+      "rank": 67,
+      "stratId": "sE",
+      "entryPrice": 0.0026,
+      "entryTime": 1798030775728,
+      "entryDate": "2026-12-23T12:59:35.728Z",
+      "entrySignal": "Golden Cross 4д назад · EMA9=0.0026 > EMA21=0.0026 · RSI=49 · Vol x1.5",
+      "strength": 69,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 0.003003,
+      "exitTime": 1798117539955,
+      "exitReason": "✅ TP +15%",
+      "pnl": 15.500000000000005,
+      "pnlUsd": 15.500000000000005,
+      "total": 115.5
+    },
     {
       "id": "ENA_sE_1797736717955",
       "symbol": "ENA",
@@ -11838,7 +11861,7 @@
     "POL_sE": 1787457765203,
     "PEPE_sE": 1797509676700,
     "GRAM_sR": 1784307697586,
-    "PUMP_sE": 1798030775729,
+    "PUMP_sE": 1798117563000,
     "LINK_sE": 1791542364023,
     "ENA_sE": 1797962545249,
     "SUI_sE": 1789972521637,
@@ -11910,18 +11933,18 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3174,
+  "scanCount": 3175,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-24T06:49:55.180Z",
-  "lastReport": "2026-12-24T04:37:34.796Z",
+  "lastScan": "2026-12-24T13:06:18.397Z",
+  "lastReport": "2026-12-24T13:06:18.397Z",
   "marketRegime": "BEAR",
   "fearGreed": 13,
   "totalStats": {
-    "trades": 504,
-    "wins": 163,
+    "trades": 505,
+    "wins": 164,
     "losses": 341,
-    "totalPnl": 47.80550101138911,
-    "invested": 50400
+    "totalPnl": 63.30550101138912,
+    "invested": 50500
   },
   "byStrategy": {
     "sR": {
@@ -11930,9 +11953,9 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 284,
-      "wins": 87,
-      "pnl": 141.5904219492185
+      "trades": 285,
+      "wins": 88,
+      "pnl": 157.0904219492185
     },
     "sM": {
       "trades": 87,
@@ -11987,9 +12010,9 @@
         "pnl": -70.85471034099666
       },
       "sE": {
-        "trades": 72,
-        "wins": 14,
-        "pnl": -169.87197786545815
+        "trades": 73,
+        "wins": 15,
+        "pnl": -154.37197786545815
       }
     },
     "BEAR_TREND": {
@@ -12027,5 +12050,5 @@
       }
     }
   },
-  "btcDominance": 53.9
+  "btcDominance": 54.1
 }
