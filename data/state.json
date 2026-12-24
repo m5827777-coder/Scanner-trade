@@ -11910,12 +11910,12 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3171,
+  "scanCount": 3172,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-23T22:30:10.687Z",
+  "lastScan": "2026-12-24T00:50:23.202Z",
   "lastReport": "2026-12-23T22:30:10.687Z",
   "marketRegime": "BEAR",
-  "fearGreed": 10,
+  "fearGreed": 13,
   "totalStats": {
     "trades": 504,
     "wins": 163,
