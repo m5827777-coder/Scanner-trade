@@ -173875,3 +173875,24 @@ FetchError: request to https://api.telegram.org/bot8534041604:AAHDJsogF5XE1KrHY1
 [2026-12-24 22:25:59 UTC] 📧 6h report sent
 [2026-12-24 22:25:59 UTC] 
 📊 ИТОГ: WR=32.5% PnL=$63.31 Trades=505
+[2026-12-25 00:06:33 UTC] ════════════════════════════════════════════════════
+[2026-12-25 00:06:33 UTC] 🤖 Bot v6 | action=scan | report=false
+[2026-12-25 00:06:33 UTC] ════════════════════════════════════════════════════
+[2026-12-25 00:06:33 UTC] 📡 Scan #3179
+[2026-12-25 00:06:33 UTC] [TG POLL] getUpdates offset=933266562
+[2026-12-25 00:06:33 UTC] [TG POLL] нет новых апдейтов
+[2026-12-25 00:06:33 UTC] 📊 BTC Dom=60%
+[2026-12-25 00:06:33 UTC] [PARAMS] Перечитаны из /home/runner/work/Scanner-trade/Scanner-trade/bot/params.json
+[2026-12-25 00:06:34 UTC] 🌡 F&G=15 Regime=BULL_TREND Open=9
+[2026-12-25 00:06:34 UTC]   📂 HOLD PEPE/sE PnL=+0.80%
+[2026-12-25 00:06:34 UTC]   📂 HOLD CC/sE PnL=+1.30%
+[2026-12-25 00:06:34 UTC]   📂 HOLD WLD/sE PnL=+7.61%
+[2026-12-25 00:06:34 UTC]   📂 HOLD HYPE/sE PnL=+5.23%
+[2026-12-25 00:06:35 UTC]   📂 HOLD VVV/sE PnL=+12.58%
+[2026-12-25 00:06:35 UTC]   📂 HOLD MORPHO/sE PnL=+0.88%
+[2026-12-25 00:06:35 UTC]   📂 HOLD PUMP/sE PnL=+6.22%
+[2026-12-25 00:06:35 UTC] 🔎 Загружаю топ-100 с CoinGecko...
+[2026-12-25 00:06:35 UTC] [CG ERR] CG 429
+[2026-12-25 00:06:35 UTC] ⚠ CoinGecko недоступен
+[2026-12-25 00:06:35 UTC] 
+📊 ИТОГ: WR=32.5% PnL=$63.31 Trades=505
