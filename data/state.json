@@ -152,6 +152,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "PI_sE_1798202463559",
+      "symbol": "PI",
+      "name": "Pi Network",
+      "coinId": "pi-network",
+      "rank": 82,
+      "stratId": "sE",
+      "entryPrice": 0.0571,
+      "entryTime": 1798202463559,
+      "entryDate": "2026-12-25T12:41:03.559Z",
+      "entrySignal": "Golden Cross вчера · EMA9=0.0537 > EMA21=0.0530 · RSI=57 · Vol x1.0",
+      "strength": 77,
+      "regime": "BULL",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11906,7 +11923,7 @@
     "TAO_sM": 1789127418747,
     "DOT_sM": 1789127419637,
     "RAIN_sR": 1789486059196,
-    "PI_sE": 1797328839118,
+    "PI_sE": 1798202463559,
     "ETHFI_sM": 1789353912899,
     "ETH_sM": 1789562303683,
     "FIL_sM": 1791911192922,
@@ -11933,10 +11950,10 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3181,
+  "scanCount": 3182,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-25T05:49:00.258Z",
-  "lastReport": "2026-12-25T04:17:23.901Z",
+  "lastScan": "2026-12-25T12:41:10.700Z",
+  "lastReport": "2026-12-25T12:41:10.700Z",
   "marketRegime": "BULL_TREND",
   "fearGreed": 15,
   "totalStats": {
@@ -12050,5 +12067,5 @@
       }
     }
   },
-  "btcDominance": 54.5
+  "btcDominance": 55.5
 }
