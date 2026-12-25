@@ -173896,3 +173896,66 @@ FetchError: request to https://api.telegram.org/bot8534041604:AAHDJsogF5XE1KrHY1
 [2026-12-25 00:06:35 UTC] ⚠ CoinGecko недоступен
 [2026-12-25 00:06:35 UTC] 
 📊 ИТОГ: WR=32.5% PnL=$63.31 Trades=505
+[2026-12-25 04:16:50 UTC] ════════════════════════════════════════════════════
+[2026-12-25 04:16:50 UTC] 🤖 Bot v6 | action=scan | report=true
+[2026-12-25 04:16:50 UTC] ════════════════════════════════════════════════════
+[2026-12-25 04:16:50 UTC] 📡 Scan #3180
+[2026-12-25 04:16:50 UTC] [TG POLL] getUpdates offset=933266562
+[2026-12-25 04:16:50 UTC] [TG POLL ERR] request to https://api.telegram.org/bot8534041604:AAHDJsogF5XE1KrHY1TAwHYI233lbPgxHdI/getUpdates?limit=20&timeout=0&offset=933266563 failed, reason: 
+FetchError: request to https://api.telegram.org/bot8534041604:AAHDJsogF5XE1KrHY1TAwHYI233lbPgxHdI/getUpdates?limit=20&timeout=0&offset=933266563 failed, reason: 
+    at ClientRequest.<anonymous> (/home/runner/work/Scanner-trade/Scanner-trade/bot/node_modules/node-fetch/lib/index.js:1501:11)
+    at ClientRequest.emit (node:events:519:28)
+    at emitErrorEvent (node:_http_client:108:11)
+    at TLSSocket.socketErrorListener (node:_http_client:575:5)
+    at TLSSocket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[2026-12-25 04:16:50 UTC] 📊 BTC Dom=54.4%
+[2026-12-25 04:16:50 UTC] [PARAMS] Перечитаны из /home/runner/work/Scanner-trade/Scanner-trade/bot/params.json
+[2026-12-25 04:16:50 UTC] 🌡 F&G=15 Regime=BULL_TREND Open=9
+[2026-12-25 04:16:51 UTC]   📂 HOLD PEPE/sE PnL=+0.42%
+[2026-12-25 04:16:51 UTC]   📂 HOLD JST/sE PnL=+5.44%
+[2026-12-25 04:16:51 UTC]   📂 HOLD CC/sE PnL=+2.66%
+[2026-12-25 04:16:51 UTC]   📂 HOLD WLD/sE PnL=+7.53%
+[2026-12-25 04:16:51 UTC]   📂 HOLD HYPE/sE PnL=+5.12%
+[2026-12-25 04:16:51 UTC]   📂 HOLD VVV/sE PnL=+11.71%
+[2026-12-25 04:16:52 UTC]   📂 HOLD MORPHO/sE PnL=+0.62%
+[2026-12-25 04:16:52 UTC]   📂 HOLD FIGR_HELOC/sE PnL=+0.74%
+[2026-12-25 04:16:52 UTC]   📂 HOLD PUMP/sE PnL=+3.83%
+[2026-12-25 04:16:52 UTC] 🔎 Загружаю топ-100 с CoinGecko...
+[2026-12-25 04:16:52 UTC] ✓ CoinGecko: 82 токенов. Проверяю входы...
+[2026-12-25 04:16:57 UTC]   ⏭ XMR: нет данных (monero)
+[2026-12-25 04:16:58 UTC]   ⏭ WBT: нет данных (whitebit)
+[2026-12-25 04:17:02 UTC]   ⏭ BUIDL: нет данных (blackrock-usd-institutional-digital-liquidity-fund)
+[2026-12-25 04:17:03 UTC]   ⏭ EURSAFO: нет данных (spiko-amundi-overnight-swap-fund-eur)
+[2026-12-25 04:17:05 UTC]   ⏭ U: нет данных (united-stables)
+[2026-12-25 04:17:06 UTC]   ⏭ QNT: нет данных (quant-network)
+[2026-12-25 04:17:08 UTC]   ⏭ OUSD: нет данных (open-usd)
+[2026-12-25 04:17:08 UTC]   ⏭ JST: нет данных (just)
+[2026-12-25 04:17:09 UTC]   ⏭ USDGO: нет данных (usdgo)
+[2026-12-25 04:17:09 UTC]   ⏭ M: нет данных (memecore)
+[2026-12-25 04:17:09 UTC]   ⏭ HTX: нет данных (htx-dao)
+[2026-12-25 04:17:10 UTC]   ⏭ RAIN: нет данных (rain)
+[2026-12-25 04:17:11 UTC]   ⏭ PIEVERSE: нет данных (pieverse)
+[2026-12-25 04:17:13 UTC]   ⏭ BGB: нет данных (bitget-token)
+[2026-12-25 04:17:15 UTC]   ⏭ SOFID: нет данных (sofiusd)
+[2026-12-25 04:17:16 UTC]   ⏭ GT: нет данных (gatechain-token)
+[2026-12-25 04:17:16 UTC]   ⏭ EURCV: нет данных (societe-generale-forge-eurcv)
+[2026-12-25 04:17:16 UTC]   ⏭ GHO: нет данных (gho)
+[2026-12-25 04:17:17 UTC]   ⏭ KAS: нет данных (kaspa)
+[2026-12-25 04:17:17 UTC]   ⏭ BTW: нет данных (bitway)
+[2026-12-25 04:17:18 UTC]   ⏭ MNT: нет данных (mantle)
+[2026-12-25 04:17:18 UTC]   ⏭ JAAA: нет данных (janus-henderson-anemoy-aaa-clo-fund)
+[2026-12-25 04:17:20 UTC]   ⏭ PEARL: нет данных (pearl-2)
+[2026-12-25 04:17:21 UTC]   ⏭ XDC: нет данных (xdce-crowd-sale)
+[2026-12-25 04:17:21 UTC]   ⏭ BDX: нет данных (beldex)
+[2026-12-25 04:17:21 UTC]   ⏭ 币安人生: нет данных (bianrensheng)
+[2026-12-25 04:17:22 UTC]   ⏭ NEXO: нет данных (nexo)
+[2026-12-25 04:17:22 UTC]   ⏭ EURC: нет данных (euro-coin)
+[2026-12-25 04:17:23 UTC]   ⏭ CAKE: нет данных (pancakeswap-token)
+[2026-12-25 04:17:23 UTC] ✅ Данные: 53 токенов OK, 29 недоступно | Открыто: 0 | Всего: 9
+[2026-12-25 04:17:24 UTC] [EMAIL] ✅ → m5827777@gmail.com
+[2026-12-25 04:17:25 UTC] 📧 6h report sent
+[2026-12-25 04:17:25 UTC] 
+📊 ИТОГ: WR=32.5% PnL=$63.31 Trades=505
