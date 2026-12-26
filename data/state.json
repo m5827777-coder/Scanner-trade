@@ -186,6 +186,23 @@
       "size": 100,
       "src": "CoinGecko",
       "peakPnl": 0
+    },
+    {
+      "id": "TAO_sE_1798287441179",
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "coinId": "bittensor",
+      "rank": 39,
+      "stratId": "sE",
+      "entryPrice": 176.02,
+      "entryTime": 1798287441179,
+      "entryDate": "2026-12-26T12:17:21.179Z",
+      "entrySignal": "Golden Cross 2д назад · EMA9=167.5253 > EMA21=165.4358 · RSI=55 · Vol x1.0",
+      "strength": 78,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11910,7 +11927,7 @@
     "PAXG_sE": 1785903554683,
     "XAUT_sE": 1785912340985,
     "USDGO_sE": 1789661044289,
-    "TAO_sE": 1788027211177,
+    "TAO_sE": 1798287441179,
     "OKB_sM": 1791542367527,
     "ETHFI_sE": 1786788688360,
     "DOGE_sE": 1791542363196,
@@ -11967,10 +11984,10 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3189,
+  "scanCount": 3190,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-26T09:47:36.188Z",
-  "lastReport": "2026-12-26T04:15:49.609Z",
+  "lastScan": "2026-12-26T12:17:41.327Z",
+  "lastReport": "2026-12-26T12:17:41.326Z",
   "marketRegime": "BEAR",
   "fearGreed": 15,
   "totalStats": {
@@ -12084,5 +12101,5 @@
       }
     }
   },
-  "btcDominance": 55.2
+  "btcDominance": 55.3
 }
