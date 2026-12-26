@@ -174253,3 +174253,56 @@ FetchError: request to https://api.telegram.org/bot8534041604:AAHDJsogF5XE1KrHY1
 [2026-12-25 23:21:11 UTC] ⚠ CoinGecko недоступен
 [2026-12-25 23:21:11 UTC] 
 📊 ИТОГ: WR=32.5% PnL=$63.31 Trades=505
+[2026-12-26 03:08:39 UTC] ════════════════════════════════════════════════════
+[2026-12-26 03:08:39 UTC] 🤖 Bot v6 | action=scan | report=false
+[2026-12-26 03:08:39 UTC] ════════════════════════════════════════════════════
+[2026-12-26 03:08:39 UTC] 📡 Scan #3187
+[2026-12-26 03:08:39 UTC] [TG POLL] getUpdates offset=933266562
+[2026-12-26 03:08:39 UTC] [TG POLL] нет новых апдейтов
+[2026-12-26 03:08:40 UTC] 📊 BTC Dom=54.5%
+[2026-12-26 03:08:40 UTC] [PARAMS] Перечитаны из /home/runner/work/Scanner-trade/Scanner-trade/bot/params.json
+[2026-12-26 03:08:40 UTC] 🌡 F&G=15 Regime=BEAR Open=10
+[2026-12-26 03:08:40 UTC]   📂 HOLD PEPE/sE PnL=+0.91%
+[2026-12-26 03:08:40 UTC]   📂 HOLD JST/sE PnL=+6.50%
+[2026-12-26 03:08:40 UTC]   📂 HOLD CC/sE PnL=+11.02%
+[2026-12-26 03:08:41 UTC]   📂 HOLD WLD/sE PnL=+7.37%
+[2026-12-26 03:08:41 UTC]   📂 HOLD HYPE/sE PnL=+3.51%
+[2026-12-26 03:08:41 UTC]   📂 HOLD VVV/sE PnL=+9.38%
+[2026-12-26 03:08:41 UTC]   📂 HOLD MORPHO/sE PnL=+3.02%
+[2026-12-26 03:08:41 UTC]   📂 HOLD PUMP/sE PnL=+4.56%
+[2026-12-26 03:08:42 UTC]   📂 HOLD PI/sE PnL=-1.30%
+[2026-12-26 03:08:42 UTC] 🔎 Загружаю топ-100 с CoinGecko...
+[2026-12-26 03:08:42 UTC] ✓ CoinGecko: 82 токенов. Проверяю входы...
+[2026-12-26 03:08:44 UTC]   ⏭ FIGR_HELOC: нет данных (figure-heloc)
+[2026-12-26 03:08:47 UTC]   ⏭ XMR: нет данных (monero)
+[2026-12-26 03:08:47 UTC]   ⏭ WBT: нет данных (whitebit)
+[2026-12-26 03:08:52 UTC]   ⏭ BUIDL: нет данных (blackrock-usd-institutional-digital-liquidity-fund)
+[2026-12-26 03:08:52 UTC]   ⏭ EURSAFO: нет данных (spiko-amundi-overnight-swap-fund-eur)
+[2026-12-26 03:08:54 UTC]   ⏭ U: нет данных (united-stables)
+[2026-12-26 03:08:55 UTC]   ⏭ QNT: нет данных (quant-network)
+[2026-12-26 03:08:57 UTC]   ⏭ OUSD: нет данных (open-usd)
+[2026-12-26 03:08:58 UTC]   ⏭ JST: нет данных (just)
+[2026-12-26 03:08:58 UTC]   ⏭ USDGO: нет данных (usdgo)
+[2026-12-26 03:08:59 UTC]   ⏭ HTX: нет данных (htx-dao)
+[2026-12-26 03:08:59 UTC]   ⏭ RAIN: нет данных (rain)
+[2026-12-26 03:08:59 UTC]   ⏭ M: нет данных (memecore)
+[2026-12-26 03:09:00 UTC]   ⏭ PIEVERSE: нет данных (pieverse)
+[2026-12-26 03:09:03 UTC]   ⏭ BGB: нет данных (bitget-token)
+[2026-12-26 03:09:05 UTC]   ⏭ SOFID: нет данных (sofiusd)
+[2026-12-26 03:09:05 UTC]   ⏭ GT: нет данных (gatechain-token)
+[2026-12-26 03:09:05 UTC]   ⏭ EURCV: нет данных (societe-generale-forge-eurcv)
+[2026-12-26 03:09:06 UTC]   ⏭ GHO: нет данных (gho)
+[2026-12-26 03:09:06 UTC]   ⏭ KAS: нет данных (kaspa)
+[2026-12-26 03:09:07 UTC]   ⏭ MNT: нет данных (mantle)
+[2026-12-26 03:09:07 UTC]   ⏭ JAAA: нет данных (janus-henderson-anemoy-aaa-clo-fund)
+[2026-12-26 03:09:08 UTC]   ⏭ BTW: нет данных (bitway)
+[2026-12-26 03:09:09 UTC]   ⏭ PEARL: нет данных (pearl-2)
+[2026-12-26 03:09:10 UTC]   ⏭ XDC: нет данных (xdce-crowd-sale)
+[2026-12-26 03:09:10 UTC]   ⏭ 币安人生: нет данных (bianrensheng)
+[2026-12-26 03:09:11 UTC]   ⏭ BDX: нет данных (beldex)
+[2026-12-26 03:09:11 UTC]   ⏭ EURC: нет данных (euro-coin)
+[2026-12-26 03:09:12 UTC]   ⏭ CAKE: нет данных (pancakeswap-token)
+[2026-12-26 03:09:13 UTC]   ⏭ NEXO: нет данных (nexo)
+[2026-12-26 03:09:13 UTC] ✅ Данные: 52 токенов OK, 30 недоступно | Открыто: 0 | Всего: 10
+[2026-12-26 03:09:13 UTC] 
+📊 ИТОГ: WR=32.5% PnL=$63.31 Trades=505
