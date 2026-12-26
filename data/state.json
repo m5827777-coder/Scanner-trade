@@ -169,6 +169,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "XMR_sE_1798278426178",
+      "symbol": "XMR",
+      "name": "Monero",
+      "coinId": "monero",
+      "rank": 15,
+      "stratId": "sE",
+      "entryPrice": 402.31714640854443,
+      "entryTime": 1798278426178,
+      "entryDate": "2026-12-26T09:47:06.178Z",
+      "entrySignal": "Golden Cross 2д назад · EMA9=385.7800 > EMA21=378.8247 · RSI=55 · Vol x1.3",
+      "strength": 81,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "CoinGecko",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11833,7 +11850,7 @@
     "ASTER_sE": 1794257963440,
     "NEAR_sM": 1789991142330,
     "RENDER_sE": 1789931960550,
-    "XMR_sE": 1794386001519,
+    "XMR_sE": 1798278426178,
     "ZEC_sM": 1791532946022,
     "ICP_sR": 1779986502655,
     "WLD_sE": 1797945694254,
@@ -11950,9 +11967,9 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3188,
+  "scanCount": 3189,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-26T04:15:49.609Z",
+  "lastScan": "2026-12-26T09:47:36.188Z",
   "lastReport": "2026-12-26T04:15:49.609Z",
   "marketRegime": "BEAR",
   "fearGreed": 15,
@@ -12067,5 +12084,5 @@
       }
     }
   },
-  "btcDominance": 54.3
+  "btcDominance": 55.2
 }
