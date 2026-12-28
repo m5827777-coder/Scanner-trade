@@ -220,6 +220,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "LIT_sE_1798471443610",
+      "symbol": "LIT",
+      "name": "Lighter",
+      "coinId": "lighter",
+      "rank": 81,
+      "stratId": "sE",
+      "entryPrice": 2.5474,
+      "entryTime": 1798471443610,
+      "entryDate": "2026-12-28T15:24:03.610Z",
+      "entrySignal": "Golden Cross 8д назад · EMA9=2.4776 > EMA21=2.4020 · RSI=54 · Vol x1.1",
+      "strength": 75,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11938,7 +11955,7 @@
     "PUMP_sM": 1786067830795,
     "BTC_sE": 1787149522773,
     "SHIB_sE": 1787456118298,
-    "LIT_sE": 1786624845830,
+    "LIT_sE": 1798471443610,
     "UNI_sM": 1789712862379,
     "BEAT_sE": 1785460927285,
     "PAXG_sE": 1785903554683,
@@ -12001,10 +12018,10 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3204,
+  "scanCount": 3205,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-28T06:39:54.096Z",
-  "lastReport": "2026-12-28T04:22:46.031Z",
+  "lastScan": "2026-12-28T15:24:10.247Z",
+  "lastReport": "2026-12-28T15:24:10.247Z",
   "marketRegime": "BEAR",
   "fearGreed": 13,
   "totalStats": {
@@ -12118,5 +12135,5 @@
       }
     }
   },
-  "btcDominance": 55.1
+  "btcDominance": 54.4
 }
