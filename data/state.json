@@ -86,23 +86,6 @@
       "peakPnl": 0
     },
     {
-      "id": "VVV_sE_1798038857706",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "coinId": "venice-token",
-      "rank": 51,
-      "stratId": "sE",
-      "entryPrice": 29.73,
-      "entryTime": 1798038857706,
-      "entryDate": "2026-12-23T15:14:17.706Z",
-      "entrySignal": "Golden Cross 6д назад · EMA9=27.9436 > EMA21=25.9957 · RSI=63 · Vol x1.0",
-      "strength": 72,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "MORPHO_sE_1798038861484",
       "symbol": "MORPHO",
       "name": "Morpho",
@@ -114,40 +97,6 @@
       "entryDate": "2026-12-23T15:14:21.484Z",
       "entrySignal": "Golden Cross 4д назад · EMA9=1.5208 > EMA21=1.4882 · RSI=50 · Vol x1.1",
       "strength": 62,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
-      "id": "FIGR_HELOC_sE_1798064974204",
-      "symbol": "FIGR_HELOC",
-      "name": "Figure Heloc",
-      "coinId": "figure-heloc",
-      "rank": 8,
-      "stratId": "sE",
-      "entryPrice": 1.03423778759462,
-      "entryTime": 1798064974204,
-      "entryDate": "2026-12-23T22:29:34.204Z",
-      "entrySignal": "Golden Cross сегодня · EMA9=1.0313 > EMA21=1.0312 · RSI=51 · Vol x1.0",
-      "strength": 70,
-      "regime": "NEUTRAL",
-      "size": 100,
-      "src": "CoinGecko",
-      "peakPnl": 0
-    },
-    {
-      "id": "PUMP_sE_1798117563000",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "coinId": "pump-fun",
-      "rank": 62,
-      "stratId": "sE",
-      "entryPrice": 0.003005,
-      "entryTime": 1798117563000,
-      "entryDate": "2026-12-24T13:06:03.000Z",
-      "entrySignal": "Golden Cross 5д назад · EMA9=0.0027 > EMA21=0.0026 · RSI=60 · Vol x2.0",
-      "strength": 84,
       "regime": "BULL_TREND",
       "size": 100,
       "src": "OKX",
@@ -240,6 +189,75 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "PUMP_sE_1798117563000",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "coinId": "pump-fun",
+      "rank": 62,
+      "stratId": "sE",
+      "entryPrice": 0.003005,
+      "entryTime": 1798117563000,
+      "entryDate": "2026-12-24T13:06:03.000Z",
+      "entrySignal": "Golden Cross 5д назад · EMA9=0.0027 > EMA21=0.0026 · RSI=60 · Vol x2.0",
+      "strength": 84,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 0.003511,
+      "exitTime": 1798506332846,
+      "exitReason": "✅ TP +15%",
+      "pnl": 16.838602329450914,
+      "pnlUsd": 16.838602329450914,
+      "total": 116.83860232945091
+    },
+    {
+      "id": "FIGR_HELOC_sE_1798064974204",
+      "symbol": "FIGR_HELOC",
+      "name": "Figure Heloc",
+      "coinId": "figure-heloc",
+      "rank": 8,
+      "stratId": "sE",
+      "entryPrice": 1.03423778759462,
+      "entryTime": 1798064974204,
+      "entryDate": "2026-12-23T22:29:34.204Z",
+      "entrySignal": "Golden Cross сегодня · EMA9=1.0313 > EMA21=1.0312 · RSI=51 · Vol x1.0",
+      "strength": 70,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "CoinGecko",
+      "peakPnl": 0,
+      "exitPrice": 1.0109755644284877,
+      "exitTime": 1798506332168,
+      "exitReason": "📉 Death Cross EMA9<EMA21",
+      "pnl": -2.2492141986258796,
+      "pnlUsd": -2.2492141986258796,
+      "total": 97.75078580137412
+    },
+    {
+      "id": "VVV_sE_1798038857706",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "coinId": "venice-token",
+      "rank": 51,
+      "stratId": "sE",
+      "entryPrice": 29.73,
+      "entryTime": 1798038857706,
+      "entryDate": "2026-12-23T15:14:17.706Z",
+      "entrySignal": "Golden Cross 6д назад · EMA9=27.9436 > EMA21=25.9957 · RSI=63 · Vol x1.0",
+      "strength": 72,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 37.04,
+      "exitTime": 1798506331118,
+      "exitReason": "✅ TP +15%",
+      "pnl": 24.587958291288256,
+      "pnlUsd": 24.587958291288256,
+      "total": 124.58795829128826
+    },
     {
       "id": "PUMP_sE_1798030775728",
       "symbol": "PUMP",
@@ -12018,18 +12036,18 @@
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3206,
+  "scanCount": 3207,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-28T17:14:15.461Z",
-  "lastReport": "2026-12-28T15:24:10.247Z",
+  "lastScan": "2026-12-29T01:06:06.649Z",
+  "lastReport": "2026-12-29T01:06:06.649Z",
   "marketRegime": "BEAR",
-  "fearGreed": 13,
+  "fearGreed": 12,
   "totalStats": {
-    "trades": 505,
-    "wins": 164,
-    "losses": 341,
-    "totalPnl": 63.30550101138912,
-    "invested": 50500
+    "trades": 508,
+    "wins": 166,
+    "losses": 342,
+    "totalPnl": 102.4828474335024,
+    "invested": 50800
   },
   "byStrategy": {
     "sR": {
@@ -12038,9 +12056,9 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 285,
-      "wins": 88,
-      "pnl": 157.0904219492185
+      "trades": 288,
+      "wins": 90,
+      "pnl": 196.26776837133178
     },
     "sM": {
       "trades": 87,
@@ -12095,9 +12113,9 @@
         "pnl": -70.85471034099666
       },
       "sE": {
-        "trades": 73,
-        "wins": 15,
-        "pnl": -154.37197786545815
+        "trades": 76,
+        "wins": 17,
+        "pnl": -115.19463144334486
       }
     },
     "BEAR_TREND": {
