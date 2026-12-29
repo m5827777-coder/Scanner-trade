@@ -35,23 +35,6 @@
       "peakPnl": 0
     },
     {
-      "id": "CC_sE_1797945680716",
-      "symbol": "CC",
-      "name": "Canton",
-      "coinId": "canton-network",
-      "rank": 23,
-      "stratId": "sE",
-      "entryPrice": 0.08156,
-      "entryTime": 1797945680716,
-      "entryDate": "2026-12-22T13:21:20.716Z",
-      "entrySignal": "Golden Cross 3д назад · EMA9=0.0760 > EMA21=0.0746 · RSI=59 · Vol x1.4",
-      "strength": 77,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "WLD_sE_1797945694254",
       "symbol": "WLD",
       "name": "Worldcoin",
@@ -237,9 +220,66 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "CC_sM_1798554327662",
+      "symbol": "CC",
+      "name": "Canton",
+      "coinId": "canton-network",
+      "rank": 22,
+      "stratId": "sM",
+      "entryPrice": 0.09436,
+      "entryTime": 1798554327662,
+      "entryDate": "2026-12-29T14:25:27.662Z",
+      "entrySignal": "Пробой 20d max $0.0927 на +1.7% · Объём x2.6 · RSI=66",
+      "strength": 89,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    },
+    {
+      "id": "PUMP_sM_1798554341128",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "coinId": "pump-fun",
+      "rank": 59,
+      "stratId": "sM",
+      "entryPrice": 0.003456,
+      "entryTime": 1798554341128,
+      "entryDate": "2026-12-29T14:25:41.128Z",
+      "entrySignal": "Пробой 20d max $0.0033 на +5.5% · Объём x1.6 · RSI=70",
+      "strength": 84,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
+    {
+      "id": "CC_sE_1797945680716",
+      "symbol": "CC",
+      "name": "Canton",
+      "coinId": "canton-network",
+      "rank": 23,
+      "stratId": "sE",
+      "entryPrice": 0.08156,
+      "entryTime": 1797945680716,
+      "entryDate": "2026-12-22T13:21:20.716Z",
+      "entrySignal": "Golden Cross 3д назад · EMA9=0.0760 > EMA21=0.0746 · RSI=59 · Vol x1.4",
+      "strength": 77,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 0.0943,
+      "exitTime": 1798554316715,
+      "exitReason": "✅ TP +15%",
+      "pnl": 15.620402157920552,
+      "pnlUsd": 15.620402157920553,
+      "total": 115.62040215792055
+    },
     {
       "id": "PUMP_sE_1798117563000",
       "symbol": "PUMP",
@@ -12021,7 +12061,7 @@
     "SUI_sE": 1789972521637,
     "CRO_sE": 1789112642560,
     "INJ_sE": 1794747503222,
-    "PUMP_sM": 1786067830795,
+    "PUMP_sM": 1798554341128,
     "BTC_sE": 1787149522773,
     "SHIB_sE": 1787456118298,
     "LIT_sE": 1798471443610,
@@ -12085,20 +12125,21 @@
     "BTW_sE": 1796006582232,
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254,
-    "JST_sE": 1797800399015
+    "JST_sE": 1797800399015,
+    "CC_sM": 1798554327662
   },
-  "scanCount": 3209,
+  "scanCount": 3210,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-29T08:10:49.442Z",
-  "lastReport": "2026-12-29T08:10:49.442Z",
+  "lastScan": "2026-12-29T14:25:58.014Z",
+  "lastReport": "2026-12-29T14:25:58.014Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
   "totalStats": {
-    "trades": 508,
-    "wins": 166,
+    "trades": 509,
+    "wins": 167,
     "losses": 342,
-    "totalPnl": 102.4828474335024,
-    "invested": 50800
+    "totalPnl": 118.10324959142295,
+    "invested": 50900
   },
   "byStrategy": {
     "sR": {
@@ -12107,9 +12148,9 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 288,
-      "wins": 90,
-      "pnl": 196.26776837133178
+      "trades": 289,
+      "wins": 91,
+      "pnl": 211.88817052925233
     },
     "sM": {
       "trades": 87,
@@ -12164,9 +12205,9 @@
         "pnl": -70.85471034099666
       },
       "sE": {
-        "trades": 76,
-        "wins": 17,
-        "pnl": -115.19463144334486
+        "trades": 77,
+        "wins": 18,
+        "pnl": -99.57422928542431
       }
     },
     "BEAR_TREND": {
@@ -12204,5 +12245,5 @@
       }
     }
   },
-  "btcDominance": 55.2
+  "btcDominance": 54.2
 }
