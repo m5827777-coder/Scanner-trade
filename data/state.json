@@ -186,6 +186,57 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "UNI_sE_1798531839321",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "coinId": "uniswap",
+      "rank": 28,
+      "stratId": "sE",
+      "entryPrice": 4.643,
+      "entryTime": 1798531839321,
+      "entryDate": "2026-12-29T08:10:39.321Z",
+      "entrySignal": "Golden Cross 8д назад · EMA9=4.4553 > EMA21=4.3377 · RSI=59 · Vol x1.1",
+      "strength": 74,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    },
+    {
+      "id": "VVV_sM_1798531843492",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "coinId": "venice-token",
+      "rank": 41,
+      "stratId": "sM",
+      "entryPrice": 37.91,
+      "entryTime": 1798531843492,
+      "entryDate": "2026-12-29T08:10:43.492Z",
+      "entrySignal": "Пробой 20d max $34.5800 на +9.6% · Объём x1.6 · RSI=72",
+      "strength": 85,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
+    },
+    {
+      "id": "AAVE_sE_1798531848382",
+      "symbol": "AAVE",
+      "name": "Aave",
+      "coinId": "aave",
+      "rank": 52,
+      "stratId": "sE",
+      "entryPrice": 95.65,
+      "entryTime": 1798531848382,
+      "entryDate": "2026-12-29T08:10:48.382Z",
+      "entrySignal": "EMA начало расхождения · EMA9=93.6455 > EMA21=92.5991 · RSI=54 · Vol x1.0",
+      "strength": 74,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -11946,8 +11997,8 @@
     "ATOM_sE": 1791559245393,
     "NEAR_sE": 1787463924108,
     "WBT_sE": 1786991769629,
-    "UNI_sE": 1788102000771,
-    "AAVE_sE": 1785647106849,
+    "UNI_sE": 1798531839321,
+    "AAVE_sE": 1798531848382,
     "WLFI_sE": 1792915640384,
     "LIT_sM": 1782981286266,
     "SOL_sE": 1789727101689,
@@ -12030,16 +12081,16 @@
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
     "U_sE": 1794462955291,
-    "VVV_sM": 1796036485949,
+    "VVV_sM": 1798531843492,
     "BTW_sE": 1796006582232,
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015
   },
-  "scanCount": 3208,
+  "scanCount": 3209,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-29T01:26:31.710Z",
-  "lastReport": "2026-12-29T01:26:31.710Z",
+  "lastScan": "2026-12-29T08:10:49.442Z",
+  "lastReport": "2026-12-29T08:10:49.442Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
   "totalStats": {
@@ -12153,5 +12204,5 @@
       }
     }
   },
-  "btcDominance": 54.4
+  "btcDominance": 55.2
 }
