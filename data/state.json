@@ -154,23 +154,6 @@
       "peakPnl": 0
     },
     {
-      "id": "LIT_sE_1798471443610",
-      "symbol": "LIT",
-      "name": "Lighter",
-      "coinId": "lighter",
-      "rank": 81,
-      "stratId": "sE",
-      "entryPrice": 2.5474,
-      "entryTime": 1798471443610,
-      "entryDate": "2026-12-28T15:24:03.610Z",
-      "entrySignal": "Golden Cross 8д назад · EMA9=2.4776 > EMA21=2.4020 · RSI=54 · Vol x1.1",
-      "strength": 75,
-      "regime": "NEUTRAL",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "UNI_sE_1798531839321",
       "symbol": "UNI",
       "name": "Uniswap",
@@ -222,23 +205,6 @@
       "peakPnl": 0
     },
     {
-      "id": "CC_sM_1798554327662",
-      "symbol": "CC",
-      "name": "Canton",
-      "coinId": "canton-network",
-      "rank": 22,
-      "stratId": "sM",
-      "entryPrice": 0.09436,
-      "entryTime": 1798554327662,
-      "entryDate": "2026-12-29T14:25:27.662Z",
-      "entrySignal": "Пробой 20d max $0.0927 на +1.7% · Объём x2.6 · RSI=66",
-      "strength": 89,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "PUMP_sM_1798554341128",
       "symbol": "PUMP",
       "name": "Pump.fun",
@@ -257,6 +223,52 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "CC_sM_1798554327662",
+      "symbol": "CC",
+      "name": "Canton",
+      "coinId": "canton-network",
+      "rank": 22,
+      "stratId": "sM",
+      "entryPrice": 0.09436,
+      "entryTime": 1798554327662,
+      "entryDate": "2026-12-29T14:25:27.662Z",
+      "entrySignal": "Пробой 20d max $0.0927 на +1.7% · Объём x2.6 · RSI=66",
+      "strength": 89,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 0.08739,
+      "exitTime": 1798582758331,
+      "exitReason": "🛑 SL -7%",
+      "pnl": -7.386604493429423,
+      "pnlUsd": -7.386604493429422,
+      "total": 92.61339550657058
+    },
+    {
+      "id": "LIT_sE_1798471443610",
+      "symbol": "LIT",
+      "name": "Lighter",
+      "coinId": "lighter",
+      "rank": 81,
+      "stratId": "sE",
+      "entryPrice": 2.5474,
+      "entryTime": 1798471443610,
+      "entryDate": "2026-12-28T15:24:03.610Z",
+      "entrySignal": "Golden Cross 8д назад · EMA9=2.4776 > EMA21=2.4020 · RSI=54 · Vol x1.1",
+      "strength": 75,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 2.2401,
+      "exitTime": 1798582757008,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -12.063280207270163,
+      "pnlUsd": -12.063280207270163,
+      "total": 87.93671979272983
+    },
     {
       "id": "CC_sE_1797945680716",
       "symbol": "CC",
@@ -12064,7 +12076,7 @@
     "PUMP_sM": 1798554341128,
     "BTC_sE": 1787149522773,
     "SHIB_sE": 1787456118298,
-    "LIT_sE": 1798471443610,
+    "LIT_sE": 1798661957008,
     "UNI_sM": 1789712862379,
     "BEAT_sE": 1785460927285,
     "PAXG_sE": 1785903554683,
@@ -12126,20 +12138,20 @@
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015,
-    "CC_sM": 1798554327662
+    "CC_sM": 1798661958331
   },
-  "scanCount": 3211,
+  "scanCount": 3212,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-29T16:30:20.325Z",
-  "lastReport": "2026-12-29T14:25:58.014Z",
+  "lastScan": "2026-12-29T22:19:55.350Z",
+  "lastReport": "2026-12-29T22:19:55.350Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
   "totalStats": {
-    "trades": 509,
+    "trades": 511,
     "wins": 167,
-    "losses": 342,
-    "totalPnl": 118.10324959142295,
-    "invested": 50900
+    "losses": 344,
+    "totalPnl": 98.65336489072337,
+    "invested": 51100
   },
   "byStrategy": {
     "sR": {
@@ -12148,14 +12160,14 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 289,
+      "trades": 290,
       "wins": 91,
-      "pnl": 211.88817052925233
+      "pnl": 199.82489032198217
     },
     "sM": {
-      "trades": 87,
+      "trades": 88,
       "wins": 25,
-      "pnl": -18.615627470266865
+      "pnl": -26.00223196369629
     }
   },
   "byRegime": {
@@ -12200,14 +12212,14 @@
         "pnl": -128.447593665484
       },
       "sM": {
-        "trades": 13,
+        "trades": 14,
         "wins": 3,
-        "pnl": -70.85471034099666
+        "pnl": -78.24131483442608
       },
       "sE": {
-        "trades": 77,
+        "trades": 78,
         "wins": 18,
-        "pnl": -99.57422928542431
+        "pnl": -111.63750949269448
       }
     },
     "BEAR_TREND": {
@@ -12245,5 +12257,5 @@
       }
     }
   },
-  "btcDominance": 54.1
+  "btcDominance": 54.3
 }
