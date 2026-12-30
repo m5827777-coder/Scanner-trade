@@ -171,23 +171,6 @@
       "peakPnl": 0
     },
     {
-      "id": "AAVE_sE_1798531848382",
-      "symbol": "AAVE",
-      "name": "Aave",
-      "coinId": "aave",
-      "rank": 52,
-      "stratId": "sE",
-      "entryPrice": 95.65,
-      "entryTime": 1798531848382,
-      "entryDate": "2026-12-29T08:10:48.382Z",
-      "entrySignal": "EMA начало расхождения · EMA9=93.6455 > EMA21=92.5991 · RSI=54 · Vol x1.0",
-      "strength": 74,
-      "regime": "NEUTRAL",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "PUMP_sM_1798554341128",
       "symbol": "PUMP",
       "name": "Pump.fun",
@@ -206,6 +189,29 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "AAVE_sE_1798531848382",
+      "symbol": "AAVE",
+      "name": "Aave",
+      "coinId": "aave",
+      "rank": 52,
+      "stratId": "sE",
+      "entryPrice": 95.65,
+      "entryTime": 1798531848382,
+      "entryDate": "2026-12-29T08:10:48.382Z",
+      "entrySignal": "EMA начало расхождения · EMA9=93.6455 > EMA21=92.5991 · RSI=54 · Vol x1.0",
+      "strength": 74,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 89.76,
+      "exitTime": 1798605588037,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -6.157867224255097,
+      "pnlUsd": -6.157867224255097,
+      "total": 93.8421327757449
+    },
     {
       "id": "JST_sE_1797800399015",
       "symbol": "JST",
@@ -12056,7 +12062,7 @@
     "NEAR_sE": 1787463924108,
     "WBT_sE": 1786991769629,
     "UNI_sE": 1798531839321,
-    "AAVE_sE": 1798531848382,
+    "AAVE_sE": 1798684788037,
     "WLFI_sE": 1792915640384,
     "LIT_sM": 1782981286266,
     "SOL_sE": 1789727101689,
@@ -12146,18 +12152,18 @@
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3214,
+  "scanCount": 3215,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-30T02:47:39.853Z",
-  "lastReport": "2026-12-29T22:59:50.574Z",
+  "lastScan": "2026-12-30T04:40:21.444Z",
+  "lastReport": "2026-12-30T04:40:21.444Z",
   "marketRegime": "BEAR",
   "fearGreed": 10,
   "totalStats": {
-    "trades": 512,
+    "trades": 513,
     "wins": 168,
-    "losses": 344,
-    "totalPnl": 114.33629735102427,
-    "invested": 51200
+    "losses": 345,
+    "totalPnl": 108.17843012676917,
+    "invested": 51300
   },
   "byStrategy": {
     "sR": {
@@ -12166,9 +12172,9 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 291,
+      "trades": 292,
       "wins": 92,
-      "pnl": 215.50782278228309
+      "pnl": 209.349955558028
     },
     "sM": {
       "trades": 88,
@@ -12223,9 +12229,9 @@
         "pnl": -78.24131483442608
       },
       "sE": {
-        "trades": 79,
+        "trades": 80,
         "wins": 19,
-        "pnl": -95.95457703239357
+        "pnl": -102.11244425664867
       }
     },
     "BEAR_TREND": {
