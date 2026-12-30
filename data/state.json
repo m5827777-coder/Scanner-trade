@@ -18,23 +18,6 @@
       "peakPnl": 0
     },
     {
-      "id": "JST_sE_1797800399015",
-      "symbol": "JST",
-      "name": "JUST",
-      "coinId": "just",
-      "rank": 57,
-      "stratId": "sE",
-      "entryPrice": 0.15953,
-      "entryTime": 1797800399015,
-      "entryDate": "2026-12-20T20:59:59.015Z",
-      "entrySignal": "Golden Cross 8д назад · EMA9=0.1575 > EMA21=0.1536 · RSI=59 · Vol x2.0",
-      "strength": 78,
-      "regime": "BULL",
-      "size": 100,
-      "src": "Bybit",
-      "peakPnl": 0
-    },
-    {
       "id": "WLD_sE_1797945694254",
       "symbol": "WLD",
       "name": "Worldcoin",
@@ -223,6 +206,29 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "JST_sE_1797800399015",
+      "symbol": "JST",
+      "name": "JUST",
+      "coinId": "just",
+      "rank": 57,
+      "stratId": "sE",
+      "entryPrice": 0.15953,
+      "entryTime": 1797800399015,
+      "entryDate": "2026-12-20T20:59:59.015Z",
+      "entrySignal": "Golden Cross 8д назад · EMA9=0.1575 > EMA21=0.1536 · RSI=59 · Vol x2.0",
+      "strength": 78,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "Bybit",
+      "peakPnl": 0,
+      "exitPrice": 0.18454898215391805,
+      "exitTime": 1798598821423,
+      "exitReason": "✅ TP +15%",
+      "pnl": 15.682932460300908,
+      "pnlUsd": 15.682932460300908,
+      "total": 115.6829324603009
+    },
     {
       "id": "CC_sM_1798554327662",
       "symbol": "CC",
@@ -12140,18 +12146,18 @@
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3213,
+  "scanCount": 3214,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-29T22:59:50.574Z",
+  "lastScan": "2026-12-30T02:47:39.853Z",
   "lastReport": "2026-12-29T22:59:50.574Z",
   "marketRegime": "BEAR",
-  "fearGreed": 12,
+  "fearGreed": 10,
   "totalStats": {
-    "trades": 511,
-    "wins": 167,
+    "trades": 512,
+    "wins": 168,
     "losses": 344,
-    "totalPnl": 98.65336489072337,
-    "invested": 51100
+    "totalPnl": 114.33629735102427,
+    "invested": 51200
   },
   "byStrategy": {
     "sR": {
@@ -12160,9 +12166,9 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 290,
-      "wins": 91,
-      "pnl": 199.82489032198217
+      "trades": 291,
+      "wins": 92,
+      "pnl": 215.50782278228309
     },
     "sM": {
       "trades": 88,
@@ -12217,9 +12223,9 @@
         "pnl": -78.24131483442608
       },
       "sE": {
-        "trades": 78,
-        "wins": 18,
-        "pnl": -111.63750949269448
+        "trades": 79,
+        "wins": 19,
+        "pnl": -95.95457703239357
       }
     },
     "BEAR_TREND": {
@@ -12257,5 +12263,5 @@
       }
     }
   },
-  "btcDominance": 54.3
+  "btcDominance": 54.1
 }
