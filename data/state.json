@@ -186,6 +186,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "ALGO_sM_1798637584786",
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "coinId": "algorand",
+      "rank": 62,
+      "stratId": "sM",
+      "entryPrice": 0.11735,
+      "entryTime": 1798637584786,
+      "entryDate": "2026-12-30T13:33:04.786Z",
+      "entrySignal": "Пробой 20d max $0.1163 на +0.9% · Объём x1.5 · RSI=61",
+      "strength": 72,
+      "regime": "BULL_TREND",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -12156,7 +12173,7 @@
     "WBT_sM": 1791559242373,
     "GRAM_sE": 1790783538486,
     "PYTH_sM": 1790685220517,
-    "ALGO_sM": 1791424294772,
+    "ALGO_sM": 1798637584786,
     "STX_sM": 1792438697426,
     "AAVE_sM": 1791542365986,
     "ZRO_sM": 1792117403017,
@@ -12175,10 +12192,10 @@
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3216,
+  "scanCount": 3217,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-30T09:57:02.146Z",
-  "lastReport": "2026-12-30T04:40:21.444Z",
+  "lastScan": "2026-12-30T13:33:19.849Z",
+  "lastReport": "2026-12-30T13:33:19.849Z",
   "marketRegime": "BEAR",
   "fearGreed": 10,
   "totalStats": {
@@ -12292,5 +12309,5 @@
       }
     }
   },
-  "btcDominance": 55.1
+  "btcDominance": 54.2
 }
