@@ -203,6 +203,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "AAVE_sE_1798692326135",
+      "symbol": "AAVE",
+      "name": "Aave",
+      "coinId": "aave",
+      "rank": 52,
+      "stratId": "sE",
+      "entryPrice": 97.65,
+      "entryTime": 1798692326135,
+      "entryDate": "2026-12-31T04:45:26.135Z",
+      "entrySignal": "EMA начало расхождения · EMA9=94.5621 > EMA21=93.2248 · RSI=56 · Vol x1.1",
+      "strength": 75,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -12102,7 +12119,7 @@
     "NEAR_sE": 1787463924108,
     "WBT_sE": 1786991769629,
     "UNI_sE": 1798531839321,
-    "AAVE_sE": 1798684788037,
+    "AAVE_sE": 1798692326135,
     "WLFI_sE": 1792915640384,
     "LIT_sM": 1782981286266,
     "SOL_sE": 1789727101689,
@@ -12192,10 +12209,10 @@
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3221,
+  "scanCount": 3222,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-31T03:09:40.385Z",
-  "lastReport": "2026-12-30T23:12:12.999Z",
+  "lastScan": "2026-12-31T04:45:42.306Z",
+  "lastReport": "2026-12-31T04:45:42.305Z",
   "marketRegime": "BEAR",
   "fearGreed": 19,
   "totalStats": {
@@ -12309,5 +12326,5 @@
       }
     }
   },
-  "btcDominance": 54.8
+  "btcDominance": 55
 }
