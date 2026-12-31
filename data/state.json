@@ -220,6 +220,23 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    },
+    {
+      "id": "ETH_sE_1798713613809",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "coinId": "ethereum",
+      "rank": 2,
+      "stratId": "sE",
+      "entryPrice": 1635.37,
+      "entryTime": 1798713613809,
+      "entryDate": "2026-12-31T10:40:13.809Z",
+      "entrySignal": "Golden Cross 6д назад · EMA9=1567.3515 > EMA21=1544.3563 · RSI=57 · Vol x1.1",
+      "strength": 74,
+      "regime": "NEUTRAL",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0
     }
   ],
   "closedTrades": [
@@ -12127,7 +12144,7 @@
     "ADA_sE": 1790258223426,
     "BCH_sE": 1793325483061,
     "LTC_sE": 1787395008821,
-    "ETH_sE": 1791542365236,
+    "ETH_sE": 1798713613809,
     "AVAX_sE": 1789712865823,
     "SKY_sE": 1783587377362,
     "ARB_sE": 1785010780864,
@@ -12209,9 +12226,9 @@
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3222,
+  "scanCount": 3223,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-31T04:45:42.306Z",
+  "lastScan": "2026-12-31T10:40:51.145Z",
   "lastReport": "2026-12-31T04:45:42.305Z",
   "marketRegime": "BEAR",
   "fearGreed": 19,
@@ -12326,5 +12343,5 @@
       }
     }
   },
-  "btcDominance": 55
+  "btcDominance": 54.8
 }
