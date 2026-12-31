@@ -18,23 +18,6 @@
       "peakPnl": 0
     },
     {
-      "id": "WLD_sE_1797945694254",
-      "symbol": "WLD",
-      "name": "Worldcoin",
-      "coinId": "worldcoin-wld",
-      "rank": 65,
-      "stratId": "sE",
-      "entryPrice": 0.243,
-      "entryTime": 1797945694254,
-      "entryDate": "2026-12-22T13:21:34.254Z",
-      "entrySignal": "Golden Cross 2д назад · EMA9=0.2310 > EMA21=0.2266 · RSI=53 · Vol x1.0",
-      "strength": 79,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "HYPE_sE_1798011912332",
       "symbol": "HYPE",
       "name": "Hyperliquid",
@@ -131,23 +114,6 @@
       "entryDate": "2026-12-29T08:10:39.321Z",
       "entrySignal": "Golden Cross 8д назад · EMA9=4.4553 > EMA21=4.3377 · RSI=59 · Vol x1.1",
       "strength": 74,
-      "regime": "BULL_TREND",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
-      "id": "VVV_sM_1798531843492",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "coinId": "venice-token",
-      "rank": 41,
-      "stratId": "sM",
-      "entryPrice": 37.91,
-      "entryTime": 1798531843492,
-      "entryDate": "2026-12-29T08:10:43.492Z",
-      "entrySignal": "Пробой 20d max $34.5800 на +9.6% · Объём x1.6 · RSI=72",
-      "strength": 85,
       "regime": "BULL_TREND",
       "size": 100,
       "src": "OKX",
@@ -254,6 +220,31 @@
       "size": 100,
       "src": "OKX",
       "peakPnl": 0
+    }
+  ],
+  "closedTrades": [
+    {
+      "id": "DASH_sE_1798724882190",
+      "symbol": "DASH",
+      "name": "Dash",
+      "coinId": "dash",
+      "rank": 100,
+      "stratId": "sE",
+      "entryPrice": 36.45,
+      "entryTime": 1798724882190,
+      "entryDate": "2026-12-31T13:48:02.190Z",
+      "entrySignal": "Golden Cross вчера · EMA9=31.3459 > EMA21=30.4303 · RSI=67 · Vol x2.7",
+      "strength": 88,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 33.76,
+      "exitTime": 1798740630107,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -7.379972565157764,
+      "pnlUsd": -7.379972565157764,
+      "total": 92.62002743484224
     },
     {
       "id": "NIGHT_sE_1798724873213",
@@ -267,30 +258,63 @@
       "entryDate": "2026-12-31T13:47:53.213Z",
       "entrySignal": "Golden Cross сегодня · EMA9=0.0400 > EMA21=0.0400 · RSI=57 · Vol x1.1",
       "strength": 82,
-      "regime": "BULL_TREND",
+      "regime": "BEAR",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
+      "peakPnl": 0,
+      "exitPrice": 0.040363,
+      "exitTime": 1798740629389,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -6.696717521960233,
+      "pnlUsd": -6.696717521960233,
+      "total": 93.30328247803976
     },
     {
-      "id": "DASH_sE_1798724882190",
-      "symbol": "DASH",
-      "name": "Dash",
-      "coinId": "dash",
-      "rank": 100,
-      "stratId": "sE",
-      "entryPrice": 36.45,
-      "entryTime": 1798724882190,
-      "entryDate": "2026-12-31T13:48:02.190Z",
-      "entrySignal": "Golden Cross вчера · EMA9=31.3459 > EMA21=30.4303 · RSI=67 · Vol x2.7",
-      "strength": 88,
-      "regime": "BULL_TREND",
+      "id": "VVV_sM_1798531843492",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "coinId": "venice-token",
+      "rank": 41,
+      "stratId": "sM",
+      "entryPrice": 37.91,
+      "entryTime": 1798531843492,
+      "entryDate": "2026-12-29T08:10:43.492Z",
+      "entrySignal": "Пробой 20d max $34.5800 на +9.6% · Объём x1.6 · RSI=72",
+      "strength": 85,
+      "regime": "BEAR",
       "size": 100,
       "src": "OKX",
-      "peakPnl": 0
-    }
-  ],
-  "closedTrades": [
+      "peakPnl": 0,
+      "exitPrice": 34.5,
+      "exitTime": 1798740627538,
+      "exitReason": "🛑 SL -7%",
+      "pnl": -8.994988129781053,
+      "pnlUsd": -8.994988129781053,
+      "total": 91.00501187021895
+    },
+    {
+      "id": "WLD_sE_1797945694254",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "coinId": "worldcoin-wld",
+      "rank": 65,
+      "stratId": "sE",
+      "entryPrice": 0.243,
+      "entryTime": 1797945694254,
+      "entryDate": "2026-12-22T13:21:34.254Z",
+      "entrySignal": "Golden Cross 2д назад · EMA9=0.2310 > EMA21=0.2266 · RSI=53 · Vol x1.0",
+      "strength": 79,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 0.2268,
+      "exitTime": 1798740624890,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -6.666666666666663,
+      "pnlUsd": -6.6666666666666625,
+      "total": 93.33333333333334
+    },
     {
       "id": "TAO_sE_1798287441179",
       "symbol": "TAO",
@@ -12154,7 +12178,7 @@
     "TON_sR": 1780075400154,
     "FIL_sR": 1780410210899,
     "JUP_sR": 1780075427579,
-    "DASH_sE": 1798724882190,
+    "DASH_sE": 1798819830107,
     "SUI_sR": 1779554020771,
     "ASTER_sE": 1794257963440,
     "NEAR_sM": 1789991142330,
@@ -12162,7 +12186,7 @@
     "XMR_sE": 1798278426178,
     "ZEC_sM": 1791532946022,
     "ICP_sR": 1779986502655,
-    "WLD_sE": 1797945694254,
+    "WLD_sE": 1798819824890,
     "JUP_sE": 1787756415402,
     "MORPHO_sE": 1798038861484,
     "TON_sE": 1780599053641,
@@ -12179,7 +12203,7 @@
     "XLM_sM": 1791559240985,
     "RAIN_sE": 1788212259153,
     "WLD_sM": 1797929856643,
-    "NIGHT_sE": 1798724873213,
+    "NIGHT_sE": 1798819829389,
     "ONDO_sE": 1789699628274,
     "ZEC_sE": 1798624592262,
     "TRUMP_sM": 1781481460279,
@@ -12270,25 +12294,25 @@
     "PEPE_sM": 1793391610773,
     "TRX_sM": 1793418843948,
     "U_sE": 1794462955291,
-    "VVV_sM": 1798531843492,
+    "VVV_sM": 1798819827538,
     "BTW_sE": 1796006582232,
     "STRK_sE": 1796849832072,
     "BTW_sM": 1796690138254,
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3224,
+  "scanCount": 3225,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2026-12-31T13:48:03.666Z",
+  "lastScan": "2026-12-31T18:11:07.816Z",
   "lastReport": "2026-12-31T13:48:03.666Z",
   "marketRegime": "BEAR",
   "fearGreed": 19,
   "totalStats": {
-    "trades": 514,
+    "trades": 518,
     "wins": 168,
-    "losses": 346,
-    "totalPnl": 99.5203230934775,
-    "invested": 51400
+    "losses": 350,
+    "totalPnl": 69.7819782099118,
+    "invested": 51800
   },
   "byStrategy": {
     "sR": {
@@ -12297,14 +12321,14 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 293,
+      "trades": 296,
       "wins": 92,
-      "pnl": 200.69184852473632
+      "pnl": 179.94849177095165
     },
     "sM": {
-      "trades": 88,
+      "trades": 89,
       "wins": 25,
-      "pnl": -26.00223196369629
+      "pnl": -34.99722009347734
     }
   },
   "byRegime": {
@@ -12349,14 +12373,14 @@
         "pnl": -128.447593665484
       },
       "sM": {
-        "trades": 14,
+        "trades": 15,
         "wins": 3,
-        "pnl": -78.24131483442608
+        "pnl": -87.23630296420713
       },
       "sE": {
-        "trades": 81,
+        "trades": 84,
         "wins": 19,
-        "pnl": -110.77055128994034
+        "pnl": -131.513908043725
       }
     },
     "BEAR_TREND": {
@@ -12394,5 +12418,5 @@
       }
     }
   },
-  "btcDominance": 54.8
+  "btcDominance": 54.4
 }

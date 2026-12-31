@@ -176413,3 +176413,66 @@ FetchError: request to https://api.telegram.org/bot8534041604:AAHDJsogF5XE1KrHY1
 [2026-12-31 13:48:04 UTC] 📧 6h report sent
 [2026-12-31 13:48:04 UTC] 
 📊 ИТОГ: WR=32.7% PnL=$99.52 Trades=514
+[2026-12-31 18:10:23 UTC] ════════════════════════════════════════════════════
+[2026-12-31 18:10:23 UTC] 🤖 Bot v6 | action=scan | report=false
+[2026-12-31 18:10:23 UTC] ════════════════════════════════════════════════════
+[2026-12-31 18:10:23 UTC] 📡 Scan #3225
+[2026-12-31 18:10:23 UTC] [TG POLL] getUpdates offset=933266562
+[2026-12-31 18:10:23 UTC] [TG POLL] нет новых апдейтов
+[2026-12-31 18:10:24 UTC] 📊 BTC Dom=54.4%
+[2026-12-31 18:10:24 UTC] [PARAMS] Перечитаны из /home/runner/work/Scanner-trade/Scanner-trade/bot/params.json
+[2026-12-31 18:10:24 UTC] 🌡 F&G=19 Regime=BEAR Open=17
+[2026-12-31 18:10:24 UTC]   📂 HOLD PEPE/sE PnL=-3.27%
+[2026-12-31 18:10:24 UTC]   🔒 SL-cooldown 24ч для WLD/sE
+[2026-12-31 18:10:24 UTC]   ❌ CLOSE WLD/sE: 🛑 SL -6% PnL=-6.67% held=9д 4ч
+[2026-12-31 18:10:26 UTC]   📂 HOLD HYPE/sE PnL=+4.54%
+[2026-12-31 18:10:26 UTC]   📂 HOLD MORPHO/sE PnL=-2.76%
+[2026-12-31 18:10:26 UTC]   📂 HOLD PI/sE PnL=-0.63%
+[2026-12-31 18:10:26 UTC]   📂 HOLD XMR/sE PnL=-1.95%
+[2026-12-31 18:10:27 UTC]   📂 HOLD OKB/sE PnL=+7.67%
+[2026-12-31 18:10:27 UTC]   📂 HOLD UNI/sE PnL=+2.56%
+[2026-12-31 18:10:27 UTC]   🔒 SL-cooldown 24ч для VVV/sM
+[2026-12-31 18:10:27 UTC]   ❌ CLOSE VVV/sM: 🛑 SL -7% PnL=-8.99% held=2д 9ч
+[2026-12-31 18:10:28 UTC]   📂 HOLD PUMP/sM PnL=+5.67%
+[2026-12-31 18:10:28 UTC]   📂 HOLD ZEC/sE PnL=+9.19%
+[2026-12-31 18:10:28 UTC]   📂 HOLD ALGO/sM PnL=-6.24%
+[2026-12-31 18:10:28 UTC]   📂 HOLD AAVE/sE PnL=-5.12%
+[2026-12-31 18:10:29 UTC]   📂 HOLD ETH/sE PnL=-3.19%
+[2026-12-31 18:10:29 UTC]   📂 HOLD TRX/sE PnL=+0.08%
+[2026-12-31 18:10:29 UTC]   🔒 SL-cooldown 24ч для NIGHT/sE
+[2026-12-31 18:10:29 UTC]   ❌ CLOSE NIGHT/sE: 🛑 SL -6% PnL=-6.70% held=4ч 22м
+[2026-12-31 18:10:30 UTC]   🔒 SL-cooldown 24ч для DASH/sE
+[2026-12-31 18:10:30 UTC]   ❌ CLOSE DASH/sE: 🛑 SL -6% PnL=-7.38% held=4ч 22м
+[2026-12-31 18:10:30 UTC] 🔎 Загружаю топ-100 с CoinGecko...
+[2026-12-31 18:10:30 UTC] ✓ CoinGecko: 82 токенов. Проверяю входы...
+[2026-12-31 18:10:37 UTC]   ⏭ WBT: нет данных (whitebit)
+[2026-12-31 18:10:41 UTC]   ⏭ BUIDL: нет данных (blackrock-usd-institutional-digital-liquidity-fund)
+[2026-12-31 18:10:42 UTC]   ⏭ EURSAFO: нет данных (spiko-amundi-overnight-swap-fund-eur)
+[2026-12-31 18:10:44 UTC]   ⏭ U: нет данных (united-stables)
+[2026-12-31 18:10:46 UTC]   ⏭ QNT: нет данных (quant-network)
+[2026-12-31 18:10:48 UTC]   ⏭ OUSD: нет данных (open-usd)
+[2026-12-31 18:10:50 UTC]   ⏭ USDGO: нет данных (usdgo)
+[2026-12-31 18:10:51 UTC]   ⏭ JST: нет данных (just)
+[2026-12-31 18:10:51 UTC]   ⏭ HTX: нет данных (htx-dao)
+[2026-12-31 18:10:51 UTC]   ⏭ RAIN: нет данных (rain)
+[2026-12-31 18:10:52 UTC]   ⏭ PIEVERSE: нет данных (pieverse)
+[2026-12-31 18:10:55 UTC]   ⏭ BGB: нет данных (bitget-token)
+[2026-12-31 18:10:56 UTC]   ⏭ M: нет данных (memecore)
+[2026-12-31 18:10:56 UTC]   ⏭ SOFID: нет данных (sofiusd)
+[2026-12-31 18:10:57 UTC]   ⏭ GT: нет данных (gatechain-token)
+[2026-12-31 18:10:57 UTC]   ⏭ GHO: нет данных (gho)
+[2026-12-31 18:10:58 UTC]   ⏭ EURCV: нет данных (societe-generale-forge-eurcv)
+[2026-12-31 18:10:59 UTC]   ⏭ JAAA: нет данных (janus-henderson-anemoy-aaa-clo-fund)
+[2026-12-31 18:11:01 UTC]   ⏭ KAS: нет данных (kaspa)
+[2026-12-31 18:11:02 UTC]   ⏭ PEARL: нет данных (pearl-2)
+[2026-12-31 18:11:03 UTC]   ⏭ MNT: нет данных (mantle)
+[2026-12-31 18:11:03 UTC]   ⏭ 币安人生: нет данных (bianrensheng)
+[2026-12-31 18:11:04 UTC]   ⏭ EURC: нет данных (euro-coin)
+[2026-12-31 18:11:05 UTC]   ⏭ BDX: нет данных (beldex)
+[2026-12-31 18:11:06 UTC]   ⏭ XDC: нет данных (xdce-crowd-sale)
+[2026-12-31 18:11:06 UTC]   ⏭ NEXO: нет данных (nexo)
+[2026-12-31 18:11:07 UTC]   ⏭ MAGMA: нет данных (magma-finance)
+[2026-12-31 18:11:07 UTC]   ⏭ CAKE: нет данных (pancakeswap-token)
+[2026-12-31 18:11:07 UTC] ✅ Данные: 54 токенов OK, 28 недоступно | Открыто: 0 | Всего: 13
+[2026-12-31 18:11:07 UTC] 
+📊 ИТОГ: WR=32.4% PnL=$69.78 Trades=518
