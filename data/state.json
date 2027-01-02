@@ -12348,10 +12348,10 @@
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3234,
+  "scanCount": 3235,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2027-01-02T00:56:30.631Z",
-  "lastReport": "2027-01-01T23:10:08.293Z",
+  "lastScan": "2027-01-02T04:34:17.153Z",
+  "lastReport": "2027-01-02T04:34:17.153Z",
   "marketRegime": "BEAR",
   "fearGreed": 12,
   "totalStats": {
@@ -12465,5 +12465,5 @@
       }
     }
   },
-  "btcDominance": 53.6
+  "btcDominance": 53.8
 }
