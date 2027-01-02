@@ -120,40 +120,6 @@
       "peakPnl": 0
     },
     {
-      "id": "AAVE_sE_1798692326135",
-      "symbol": "AAVE",
-      "name": "Aave",
-      "coinId": "aave",
-      "rank": 52,
-      "stratId": "sE",
-      "entryPrice": 97.65,
-      "entryTime": 1798692326135,
-      "entryDate": "2026-12-31T04:45:26.135Z",
-      "entrySignal": "EMA начало расхождения · EMA9=94.5621 > EMA21=93.2248 · RSI=56 · Vol x1.1",
-      "strength": 75,
-      "regime": "NEUTRAL",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
-      "id": "ETH_sE_1798713613809",
-      "symbol": "ETH",
-      "name": "Ethereum",
-      "coinId": "ethereum",
-      "rank": 2,
-      "stratId": "sE",
-      "entryPrice": 1635.37,
-      "entryTime": 1798713613809,
-      "entryDate": "2026-12-31T10:40:13.809Z",
-      "entrySignal": "Golden Cross 6д назад · EMA9=1567.3515 > EMA21=1544.3563 · RSI=57 · Vol x1.1",
-      "strength": 74,
-      "regime": "NEUTRAL",
-      "size": 100,
-      "src": "OKX",
-      "peakPnl": 0
-    },
-    {
       "id": "TRX_sE_1798724851410",
       "symbol": "TRX",
       "name": "TRON",
@@ -189,6 +155,52 @@
     }
   ],
   "closedTrades": [
+    {
+      "id": "ETH_sE_1798713613809",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "coinId": "ethereum",
+      "rank": 2,
+      "stratId": "sE",
+      "entryPrice": 1635.37,
+      "entryTime": 1798713613809,
+      "entryDate": "2026-12-31T10:40:13.809Z",
+      "entrySignal": "Golden Cross 6д назад · EMA9=1567.3515 > EMA21=1544.3563 · RSI=57 · Vol x1.1",
+      "strength": 74,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 1535.57,
+      "exitTime": 1798851358419,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -6.102594519894578,
+      "pnlUsd": -6.102594519894578,
+      "total": 93.89740548010542
+    },
+    {
+      "id": "AAVE_sE_1798692326135",
+      "symbol": "AAVE",
+      "name": "Aave",
+      "coinId": "aave",
+      "rank": 52,
+      "stratId": "sE",
+      "entryPrice": 97.65,
+      "entryTime": 1798692326135,
+      "entryDate": "2026-12-31T04:45:26.135Z",
+      "entrySignal": "EMA начало расхождения · EMA9=94.5621 > EMA21=93.2248 · RSI=56 · Vol x1.1",
+      "strength": 75,
+      "regime": "BEAR",
+      "size": 100,
+      "src": "OKX",
+      "peakPnl": 0,
+      "exitPrice": 90.72,
+      "exitTime": 1798851357636,
+      "exitReason": "🛑 SL -6%",
+      "pnl": -7.096774193548394,
+      "pnlUsd": -7.096774193548395,
+      "total": 92.9032258064516
+    },
     {
       "id": "ALGO_sM_1798637584786",
       "symbol": "ALGO",
@@ -12246,7 +12258,7 @@
     "NEAR_sE": 1787463924108,
     "WBT_sE": 1786991769629,
     "UNI_sE": 1798531839321,
-    "AAVE_sE": 1798692326135,
+    "AAVE_sE": 1798930557636,
     "WLFI_sE": 1792915640384,
     "LIT_sM": 1782981286266,
     "SOL_sE": 1789727101689,
@@ -12254,7 +12266,7 @@
     "ADA_sE": 1790258223426,
     "BCH_sE": 1793325483061,
     "LTC_sE": 1787395008821,
-    "ETH_sE": 1798713613809,
+    "ETH_sE": 1798930558419,
     "AVAX_sE": 1789712865823,
     "SKY_sE": 1783587377362,
     "ARB_sE": 1785010780864,
@@ -12336,18 +12348,18 @@
     "JST_sE": 1797800399015,
     "CC_sM": 1798661958331
   },
-  "scanCount": 3233,
+  "scanCount": 3234,
   "startedAt": "2026-05-13T20:50:15.486Z",
-  "lastScan": "2027-01-01T23:10:08.293Z",
+  "lastScan": "2027-01-02T00:56:30.631Z",
   "lastReport": "2027-01-01T23:10:08.293Z",
   "marketRegime": "BEAR",
-  "fearGreed": 19,
+  "fearGreed": 12,
   "totalStats": {
-    "trades": 521,
+    "trades": 523,
     "wins": 168,
-    "losses": 353,
-    "totalPnl": 43.64667825954682,
-    "invested": 52100
+    "losses": 355,
+    "totalPnl": 30.447309546103842,
+    "invested": 52300
   },
   "byStrategy": {
     "sR": {
@@ -12356,9 +12368,9 @@
       "pnl": -75.16929346756241
     },
     "sE": {
-      "trades": 298,
+      "trades": 300,
       "wins": 92,
-      "pnl": 163.39137673750187
+      "pnl": 150.1920080240589
     },
     "sM": {
       "trades": 90,
@@ -12413,9 +12425,9 @@
         "pnl": -96.81448788112233
       },
       "sE": {
-        "trades": 86,
+        "trades": 88,
         "wins": 19,
-        "pnl": -148.07102307717477
+        "pnl": -161.27039179061774
       }
     },
     "BEAR_TREND": {
@@ -12453,5 +12465,5 @@
       }
     }
   },
-  "btcDominance": 53.8
+  "btcDominance": 53.6
 }
